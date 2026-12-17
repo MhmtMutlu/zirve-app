@@ -76,16 +76,16 @@
   "hash": "f27c33d891b66a14"
  },
  "de/privacy/": {
-  "date": "2026-11-16",
-  "hash": "a6ab37e3e0bceb14"
+  "date": "2026-12-18",
+  "hash": "f84a54d1373ad22c"
  },
  "de/support/": {
   "date": "2026-11-20",
   "hash": "b2f79fdae3df5007"
  },
  "de/terms/": {
-  "date": "2026-11-16",
-  "hash": "520cf19dfdf3b55a"
+  "date": "2026-12-18",
+  "hash": "80d96a3f88cacb54"
  },
  "destek/": {
   "date": "2026-11-20",
@@ -156,16 +156,16 @@
   "hash": "58bb4ccb4d765a23"
  },
  "en/privacy/": {
-  "date": "2026-11-16",
-  "hash": "8d053158122a1519"
+  "date": "2026-12-18",
+  "hash": "1f382e62c39c09ec"
  },
  "en/support/": {
   "date": "2026-11-20",
   "hash": "56afd04db43342ee"
  },
  "en/terms/": {
-  "date": "2026-11-16",
-  "hash": "8ca2b5f4ea5fc923"
+  "date": "2026-12-18",
+  "hash": "62917e573d416f4a"
  },
  "es/": {
   "date": "2026-11-21",
@@ -228,16 +228,16 @@
   "hash": "d7fd7f606d0c3eec"
  },
  "es/privacy/": {
-  "date": "2026-11-16",
-  "hash": "f2ba60b16b7a4215"
+  "date": "2026-12-18",
+  "hash": "064a3063da15c02e"
  },
  "es/support/": {
   "date": "2026-11-20",
   "hash": "e3313e74da23fd96"
  },
  "es/terms/": {
-  "date": "2026-11-16",
-  "hash": "012a5da83e8193c8"
+  "date": "2026-12-18",
+  "hash": "32589667e845613a"
  },
  "fr/": {
   "date": "2026-11-21",
@@ -300,20 +300,20 @@
   "hash": "357af36e52f7eeb0"
  },
  "fr/privacy/": {
-  "date": "2026-11-16",
-  "hash": "a6632381a4a6bf84"
+  "date": "2026-12-18",
+  "hash": "34ef95357f217bc1"
  },
  "fr/support/": {
   "date": "2026-11-20",
   "hash": "5233ccb6f791144a"
  },
  "fr/terms/": {
-  "date": "2026-11-16",
-  "hash": "cabfa6016506e96e"
+  "date": "2026-12-18",
+  "hash": "366b4f64b76b7bae"
  },
  "gizlilik/": {
-  "date": "2026-11-16",
-  "hash": "44e62601550e76a9"
+  "date": "2026-12-18",
+  "hash": "cd53366881ae6701"
  },
  "hesap-silme/": {
   "date": "2026-11-16",
@@ -380,16 +380,16 @@
   "hash": "22ce30e007f13426"
  },
  "id/privacy/": {
-  "date": "2026-11-16",
-  "hash": "0d77e78987a11ea2"
+  "date": "2026-12-18",
+  "hash": "69072a8c885225ba"
  },
  "id/support/": {
   "date": "2026-11-20",
   "hash": "37d3e65da056db7f"
  },
  "id/terms/": {
-  "date": "2026-11-16",
-  "hash": "f90ccddc0c73f70b"
+  "date": "2026-12-18",
+  "hash": "02f2fd818efca531"
  },
  "it/": {
   "date": "2026-11-21",
@@ -452,16 +452,16 @@
   "hash": "5c6e66a1c38ce794"
  },
  "it/privacy/": {
-  "date": "2026-11-16",
-  "hash": "5b9ce72d758bf57d"
+  "date": "2026-12-18",
+  "hash": "2c94dfaf4f931b6a"
  },
  "it/support/": {
   "date": "2026-11-20",
   "hash": "ee4dea72b4d979a9"
  },
  "it/terms/": {
-  "date": "2026-11-16",
-  "hash": "815df3d012e54b73"
+  "date": "2026-12-18",
+  "hash": "1c4659a31d661b7d"
  },
  "ja/": {
   "date": "2026-11-21",
@@ -524,16 +524,16 @@
   "hash": "ef28b43a6044a259"
  },
  "ja/privacy/": {
-  "date": "2026-11-16",
-  "hash": "515cace36eaece28"
+  "date": "2026-12-18",
+  "hash": "b97342ba60f44067"
  },
  "ja/support/": {
   "date": "2026-11-20",
   "hash": "659acc44dc8e3353"
  },
  "ja/terms/": {
-  "date": "2026-11-16",
-  "hash": "7219500a4f806c4c"
+  "date": "2026-12-18",
+  "hash": "c74c9cca27f480eb"
  },
  "ko/": {
   "date": "2026-11-21",
@@ -596,24 +596,24 @@
   "hash": "49e6b593a93edf04"
  },
  "ko/privacy/": {
-  "date": "2026-11-16",
-  "hash": "9a3b98883aef7101"
+  "date": "2026-12-18",
+  "hash": "943d055b43733fa0"
  },
  "ko/support/": {
   "date": "2026-11-20",
   "hash": "5ee66cbcca224413"
  },
  "ko/terms/": {
-  "date": "2026-11-16",
-  "hash": "b0dfae71e1c41950"
+  "date": "2026-12-18",
+  "hash": "e2b21f28c5d5b8d3"
  },
  "kosullar/": {
-  "date": "2026-11-16",
-  "hash": "9563ed89d5e8059c"
+  "date": "2026-12-18",
+  "hash": "756af96bc0477c96"
  },
  "kvkk/": {
-  "date": "2026-11-16",
-  "hash": "17b01dbefb72e7f8"
+  "date": "2026-12-18",
+  "hash": "4e99a18920b4070c"
  },
  "nl/": {
   "date": "2026-11-21",
@@ -676,16 +676,16 @@
   "hash": "b01fb219a60a9660"
  },
  "nl/privacy/": {
-  "date": "2026-11-16",
-  "hash": "7ba74eb64274e5dc"
+  "date": "2026-12-18",
+  "hash": "367b0a1cff2be761"
  },
  "nl/support/": {
   "date": "2026-11-20",
   "hash": "655baa27ed944c76"
  },
  "nl/terms/": {
-  "date": "2026-11-16",
-  "hash": "248b5e150798a6fe"
+  "date": "2026-12-18",
+  "hash": "4e825d5f56621669"
  },
  "oyunlar/": {
   "date": "2026-11-16",
@@ -796,16 +796,16 @@
   "hash": "d6c18ed1ce8af622"
  },
  "pl/privacy/": {
-  "date": "2026-11-16",
-  "hash": "d106818b1bed208f"
+  "date": "2026-12-18",
+  "hash": "a4b6db13a75c5ddc"
  },
  "pl/support/": {
   "date": "2026-11-20",
   "hash": "940c1856ff74299f"
  },
  "pl/terms/": {
-  "date": "2026-11-16",
-  "hash": "96430a09f050f078"
+  "date": "2026-12-18",
+  "hash": "61a88cf25bf8e821"
  },
  "ru/": {
   "date": "2026-11-21",
@@ -868,16 +868,16 @@
   "hash": "65f417d409b41adf"
  },
  "ru/privacy/": {
-  "date": "2026-11-16",
-  "hash": "2bdeb0e17bab14b6"
+  "date": "2026-12-18",
+  "hash": "d5b0b98ee7f3c881"
  },
  "ru/support/": {
   "date": "2026-11-20",
   "hash": "c940ef5931e325ea"
  },
  "ru/terms/": {
-  "date": "2026-11-16",
-  "hash": "1d191dc59173cf6d"
+  "date": "2026-12-18",
+  "hash": "1de480cabb989500"
  },
  "sv/": {
   "date": "2026-11-21",
@@ -940,16 +940,16 @@
   "hash": "eaba0fd3d647d098"
  },
  "sv/privacy/": {
-  "date": "2026-11-16",
-  "hash": "f7d196339eb07e67"
+  "date": "2026-12-18",
+  "hash": "bc94278ec90903b9"
  },
  "sv/support/": {
   "date": "2026-11-20",
   "hash": "3d3a0198e13d34c9"
  },
  "sv/terms/": {
-  "date": "2026-11-16",
-  "hash": "6b84aa47ba27e1e6"
+  "date": "2026-12-18",
+  "hash": "8983f5f7c14255ae"
  },
  "th/": {
   "date": "2026-11-21",
@@ -1012,16 +1012,16 @@
   "hash": "141893b816ced56b"
  },
  "th/privacy/": {
-  "date": "2026-11-16",
-  "hash": "2cb232588714d9b3"
+  "date": "2026-12-18",
+  "hash": "b2acaf7c87a02241"
  },
  "th/support/": {
   "date": "2026-11-20",
   "hash": "ae6e4319e8dfe82b"
  },
  "th/terms/": {
-  "date": "2026-11-16",
-  "hash": "bea6a93f6788db16"
+  "date": "2026-12-18",
+  "hash": "394feb27bc57e41e"
  },
  "uk/": {
   "date": "2026-11-21",
@@ -1084,16 +1084,16 @@
   "hash": "f07504d4add652f4"
  },
  "uk/privacy/": {
-  "date": "2026-11-16",
-  "hash": "32a4a6b331a499e1"
+  "date": "2026-12-18",
+  "hash": "d895a3f885583ee7"
  },
  "uk/support/": {
   "date": "2026-11-20",
   "hash": "9a143d1e66112324"
  },
  "uk/terms/": {
-  "date": "2026-11-16",
-  "hash": "ebe194b78c1db3e6"
+  "date": "2026-12-18",
+  "hash": "10e10c0552875148"
  },
  "zh-hans/": {
   "date": "2026-11-21",
@@ -1156,16 +1156,16 @@
   "hash": "a5c19cac34ad3781"
  },
  "zh-hans/privacy/": {
-  "date": "2026-11-16",
-  "hash": "cb21d874b5a1d884"
+  "date": "2026-12-18",
+  "hash": "319a035da70bf02d"
  },
  "zh-hans/support/": {
   "date": "2026-11-20",
   "hash": "368ff17cce6d169d"
  },
  "zh-hans/terms/": {
-  "date": "2026-11-16",
-  "hash": "877619f87221bf4f"
+  "date": "2026-12-18",
+  "hash": "20f496dbea5eeff9"
  },
  "zh-hant/": {
   "date": "2026-11-21",
@@ -1228,15 +1228,15 @@
   "hash": "750141e5de8f2898"
  },
  "zh-hant/privacy/": {
-  "date": "2026-11-16",
-  "hash": "a6373664d0d73737"
+  "date": "2026-12-18",
+  "hash": "ab27c1e2daf463e9"
  },
  "zh-hant/support/": {
   "date": "2026-11-20",
   "hash": "9d0fe1eb6c9a694c"
  },
  "zh-hant/terms/": {
-  "date": "2026-11-16",
-  "hash": "639fd425e8596763"
+  "date": "2026-12-18",
+  "hash": "cf7cf08ecf0a2368"
  }
 }
