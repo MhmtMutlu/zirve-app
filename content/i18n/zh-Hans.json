@@ -1196,6 +1196,140 @@
     "aka": "这是关灯游戏的一种变体，这个名字来自 1990 年代的一款掌上游戏机。在 Zirve 中目标反了过来：点亮所有格子。"
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "新年树",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "Zirve 的新年树",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "一起装饰新年树 · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "在大家一起装饰的树上，每到达营地就能获得装饰，挂在你喜欢的位置。结束：{treeEnd}（伊斯坦布尔时间）。",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "一起装饰新年树",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "所有玩家一起装饰的同一棵树。你挂上的装饰会连同你的名字让大家看到。",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "在大家一起装饰的树上，每到达营地就能获得装饰，挂在你喜欢的位置。",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "结束：{treeEnd}（伊斯坦布尔时间）。",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "这棵树是什么？",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "结束：{treeEnd}（伊斯坦布尔时间）。之后树会保持现状，无法再挂上或购买装饰。买了但没挂上的装饰，宝石会在结束后自动退还。",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "挂上或购买装饰需要联网。",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "怎么获得装饰？",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "爬塔吧：每 {campFloors} 层有一个营地。活动开始时你到过的最高营地之上的前 {treeCampOrnaments} 个营地，每个都给 1 个营地装饰，等级依次提高：",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "青铜营地装饰",
+    "白银营地装饰",
+    "黄金营地装饰",
+    "白金营地装饰",
+    "钻石营地装饰"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "每位玩家最多 {treeCampOrnaments} 个营地装饰和 {treePurchaseLimit} 个购买的装饰，共 {treeTotalLimit} 个。树顶星星不计入。",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "特别装饰",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "树的商店有特别装饰，还有独一无二的树顶星星。",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "装饰用宝石购买，只能在本次活动中使用。挂上的装饰无法取回，并会连同你的名字让大家看到。活动结束前没挂上的装饰，宝石会在结束后自动退还。树顶装饰不计入上限。",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "怎么挂上装饰？",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "从背包选一个装饰，点“挂上装饰”。",
+    "点树上的空位，那里会出现装饰的淡色预览。点别的地方即可移动。",
+    "点“挂在这里”确认。挂上的装饰无法取回。"
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "挂上第一个营地装饰，可获得一次 {treeGems} 颗宝石。",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "浏览这棵树",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "拖动可旋转树，双指缩放可放大缩小。侧边的按钮也有相同功能。",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "点一个装饰，可看到名称、谁挂的以及何时挂的。如果名字不当，可在那里举报或屏蔽该玩家。",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "要接收新年树提醒吗？",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "想要的话，可在“设置”开启新年树提醒。当你获得新的营地装饰，以及活动结束前还有未挂上的装饰时，我们会通知你。活动期间最多 4 条，21:00–09:00 不会发送。随时可在设置 → 通知中关闭。",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "到达第一个营地，挂上装饰，赢得 {treeGems} 颗宝石。",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "新年树 – 活动插图",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve 是一款适用于 iPhone 和 iPad 的免费逻辑谜题游戏，由土耳其独立开发者 mm-apps 制作。所有玩家一起装饰的同一棵树。你挂上的装饰会连同你的名字让大家看到。",
+   "state": "translated"
   }
  }
 }

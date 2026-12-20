@@ -1196,6 +1196,140 @@
     "aka": "Es una versión del puzle conocido como lights out, que toma su nombre de un juego portátil de la década de 1990. En Zirve el objetivo es el contrario: encender todas las casillas."
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "Árbol de Año Nuevo",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "El árbol de Año Nuevo en Zirve",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "Decora el árbol de Año Nuevo · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "En un árbol que decoramos entre todos, gana adornos al llegar a los campamentos y cuélgalos donde quieras. Fin: {treeEnd} (hora de Estambul).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "Decora el árbol de Año Nuevo",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "Un árbol compartido por todos los jugadores. Todos ven los adornos que cuelgas, con tu nombre.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "En un árbol que decoramos entre todos, gana adornos al llegar a los campamentos y cuélgalos donde quieras.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "Fin: {treeEnd} (hora de Estambul).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "¿Qué es el árbol?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "Fin: {treeEnd} (hora de Estambul). Después el árbol queda como está; ya no se pueden colgar ni comprar adornos. Las gemas de los adornos que compraste y no colgaste se te devuelven automáticamente después del final.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "Para colgar y comprar adornos necesitas internet.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "¿Cómo consigo adornos?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "Sube la torre: hay un campamento cada {campFloors} pisos. Cada uno de los primeros {treeCampOrnaments} campamentos por encima del más alto que habías alcanzado al empezar el evento da 1 adorno de campamento, de un nivel más alto cada vez:",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "Adorno de campamento bronce",
+    "Adorno de campamento plata",
+    "Adorno de campamento oro",
+    "Adorno de campamento platino",
+    "Adorno de campamento diamante"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "Por jugador: hasta {treeCampOrnaments} adornos de campamento y {treePurchaseLimit} comprados, {treeTotalLimit} en total. La estrella de la punta no cuenta.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "Adornos especiales",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "La tienda del árbol tiene adornos especiales y una única estrella de la punta.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "Los adornos cuestan gemas y solo sirven en este evento. Un adorno colgado no se puede retirar y muestra tu nombre a todos. Las gemas de un adorno que no hayas colgado al final se te devuelven después automáticamente. La punta del árbol no cuenta para el límite.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "¿Cómo cuelgo un adorno?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "Elige un adorno de tu inventario y toca «Colgar el adorno».",
+    "Toca un lugar libre del árbol; allí aparece una vista previa tenue de tu adorno. Toca en otro sitio para moverlo.",
+    "Confirma con «Colgar aquí». Un adorno colgado no se puede quitar."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "Cuelga tu primer adorno de campamento y gana {treeGems} gemas, una sola vez.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "Explorar el árbol",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "Arrastra para girar el árbol y pellizca para hacer zoom. Los botones del lateral hacen lo mismo.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "Toca un adorno para ver su nombre, quién lo colgó y cuándo. Si un nombre es inapropiado, desde ahí puedes denunciarlo o bloquear al jugador.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "¿Quieres recordatorios del árbol de Año Nuevo?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "Si quieres, activa los recordatorios del árbol en Ajustes. Te avisaremos cuando ganes un adorno de campamento nuevo y, antes de que acabe el evento, si aún te quedan adornos por colgar. Como mucho 4 notificaciones durante el evento, nunca entre las 21:00 y las 09:00. Puedes desactivarlas cuando quieras en Ajustes → Notificaciones.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "Llega a tu primer campamento, cuelga tu adorno y gana {treeGems} gemas.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "Árbol de Año Nuevo – ilustración del evento",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve es un juego gratuito de puzles de lógica para iPhone y iPad de mm-apps, un desarrollador independiente de Türkiye. Un árbol compartido por todos los jugadores. Todos ven los adornos que cuelgas, con tu nombre.",
+   "state": "translated"
   }
  }
 }

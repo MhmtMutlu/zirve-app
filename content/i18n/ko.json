@@ -1196,6 +1196,140 @@
     "aka": "1990년대 휴대용 게임에서 이름을 딴 '라이츠 아웃(lights out)' 퍼즐의 한 변형이에요. Zirve에서는 목표가 반대예요. 모든 칸에 불을 켜세요."
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "새해 트리",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "Zirve의 새해 트리",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "다 함께 새해 트리 꾸미기 · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "모두가 함께 꾸미는 트리에서 캠프에 도착할 때마다 장식을 받아 원하는 곳에 걸어 보세요. 종료: {treeEnd} (이스탄불 시간).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "다 함께 새해 트리 꾸미기",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "모든 플레이어가 함께 꾸미는 트리예요. 내가 건 장식은 내 이름과 함께 모두가 볼 수 있어요.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "모두가 함께 꾸미는 트리에서 캠프에 도착할 때마다 장식을 받아 원하는 곳에 걸어 보세요.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "종료: {treeEnd} (이스탄불 시간).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "트리가 뭐예요?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "종료: {treeEnd} (이스탄불 시간). 이후 트리는 그대로 남고, 더 이상 장식을 걸거나 살 수 없어요. 사 놓고 걸지 않은 장식의 보석은 종료 후 자동으로 돌려드려요.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "장식을 걸거나 사려면 인터넷이 필요해요.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "장식은 어떻게 얻나요?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "탑을 올라가세요: {campFloors}층마다 캠프가 있어요. 이벤트 시작 때 도달한 가장 높은 캠프 위의 첫 {treeCampOrnaments}개 캠프마다 캠프 장식을 1개씩 받고, 등급이 차례로 올라가요:",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "브론즈 캠프 장식",
+    "실버 캠프 장식",
+    "골드 캠프 장식",
+    "플래티넘 캠프 장식",
+    "다이아몬드 캠프 장식"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "플레이어당 캠프 장식 최대 {treeCampOrnaments}개, 구매 장식 최대 {treePurchaseLimit}개, 합계 {treeTotalLimit}개까지예요. 꼭대기 별은 포함되지 않아요.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "특별 장식",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "트리 상점에는 특별한 장식과 단 하나뿐인 꼭대기 별이 있어요.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "장식은 보석으로 사며 이번 이벤트에서만 쓸 수 있어요. 건 장식은 되돌릴 수 없고 내 이름과 함께 모두에게 보여요. 종료까지 걸지 않은 장식의 보석은 종료 후 자동으로 돌려드려요. 꼭대기 장식은 한도에 포함되지 않아요.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "장식은 어떻게 거나요?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "보관함에서 장식을 고르고 '장식 걸기'를 누르세요.",
+    "트리의 빈 곳을 누르면 그 자리에 장식의 흐린 미리보기가 나타나요. 다른 곳을 누르면 옮길 수 있어요.",
+    "'여기에 걸기'로 확정하세요. 건 장식은 되돌릴 수 없어요."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "첫 캠프 장식을 걸면 한 번 보석 {treeGems}개를 받아요.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "트리 둘러보기",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "드래그해서 트리를 돌리고, 두 손가락으로 확대·축소하세요. 옆의 버튼으로도 할 수 있어요.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "장식을 누르면 이름과 누가 언제 걸었는지 볼 수 있어요. 부적절한 이름이 있으면 거기서 신고하거나 플레이어를 차단할 수 있어요.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "새해 트리 알림을 받을까요?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "원하면 설정에서 트리 알림을 켤 수 있어요. 새 캠프 장식을 받았을 때, 그리고 이벤트가 끝나기 전에 걸지 않은 장식이 남아 있을 때 알려 드려요. 이벤트 동안 최대 4번, 21:00~09:00에는 보내지 않아요. 설정 → 알림에서 언제든 끌 수 있어요.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "첫 캠프에 도착해 장식을 걸고 보석 {treeGems}개를 받으세요.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "새해 트리 – 이벤트 일러스트",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve는 튀르키예의 독립 개발자 mm-apps가 만든 iPhone·iPad용 무료 논리 퍼즐 게임이에요. 모든 플레이어가 함께 꾸미는 트리예요. 내가 건 장식은 내 이름과 함께 모두가 볼 수 있어요.",
+   "state": "translated"
   }
  }
 }

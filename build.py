@@ -28,6 +28,8 @@ FACTS = json.loads((DATA / "facts.json").read_text())
 BASE = SITE["baseUrl"].rstrip("/")
 LIVE = FACTS["versions"][FACTS["live"]]
 APP_STORE_URL = f"https://apps.apple.com/app/id{FACTS['appStoreId']}"
+TREE = FACTS["newYearTree"]
+TREE_EVENT_URL = f"{APP_STORE_URL}?eventid={TREE['appStoreEventId']}"
 
 
 # ---------------------------------------------------------------------------------------------- languages
@@ -82,6 +84,8 @@ PAGES = {
     "support": {"tr": "destek/", "*": "support/"},
     "games":   {"tr": "oyunlar/", "*": "games/"},
     "press":   {"tr": "basin/", "*": "press/"},
+    # The New Year tree event (1.4). One lasting URL without a year: next December the same page is updated.
+    "tree":    {"tr": "yilbasi-agaci/", "*": "new-year-tree/"},
 }
 # Game pages (plan §4.4): Turkish slug, slug in every other language. No trademarked genre name in a URL.
 GAME_SLUGS = {
@@ -95,7 +99,7 @@ PAGES.update({f"game.{k}": {"tr": f"oyunlar/{tr}/", "*": f"games/{slug}/"} for k
 PAGE_LANGS = {"press": ("tr", "en")}
 PAGE_KEYS = {"press": "press."}
 DOCS = ("privacy", "terms", "kvkk", "delete", "support")    # bodies in src/<doc>.<lang>.html
-SMART_BANNER_ARG = {"daily": "zirve://daily"}               # apple-itunes-app app-argument per page
+SMART_BANNER_ARG = {"daily": "zirve://daily", "tree": "zirve://tree"}               # apple-itunes-app app-argument per page
 
 
 def page_path(page, lang):
@@ -170,6 +174,11 @@ def fact_context(code):
         "appLanguageCount": len(names),
         "appLanguageNames": ", ".join(names),
         "storeName": FACTS["storeNames"].get(code, FACTS["storeNames"]["en"]),
+        "campFloors": FACTS["campEveryFloors"],
+        "treeCampOrnaments": TREE["campOrnaments"],
+        "treePurchaseLimit": TREE["purchaseLimit"],
+        "treeTotalLimit": TREE["totalLimit"],
+        "treeGems": TREE["participationGems"],
         "year": SITE["copyrightYear"],
         "holder": SITE["copyrightHolder"],
     }
@@ -185,6 +194,8 @@ class T:
         self.code, self.lang = code, LANG[code]
         self.s = STRINGS[code]
         self.ctx = fact_context(code)
+        # End of the New Year tree event in this language's date format, Istanbul local time (facts.json).
+        self.ctx["treeEnd"] = f"{self.date(TREE['endsLocalDate'])} {TREE['endsLocalTime']}"
 
     def href(self, page):
         """Root-relative link to a page in this language, or in Turkish when it does not exist in this language."""
@@ -398,7 +409,8 @@ def app_node(t):
 
 
 # ------------------------------------------------------------------------------------------- layout
-def head(t, page, title, desc, *, graph=None, noindex=False, preload=False):
+def head(t, page, title, desc, *, graph=None, noindex=False, preload=False, og=None, og_alt=None):
+    """`og`/`og_alt`: a page's own 1200×630 card (path under the site root) instead of the language card."""
     langs = doc_langs(page) if page else []
     url = page_url(page, t.code) if page else None
     out = [f'<!doctype html>\n<html lang="{t.lang.html_lang}">\n<head>\n<meta charset="utf-8">',
@@ -420,7 +432,7 @@ def head(t, page, title, desc, *, graph=None, noindex=False, preload=False):
         out.append(f'<link rel="alternate" hreflang="x-default" href="{page_url(page, default)}">')
     arg = SMART_BANNER_ARG.get(page)
     out.append(f'<meta name="apple-itunes-app" content="app-id={FACTS["appStoreId"]}' + (f', app-argument={arg}"' if arg else '"') + ">")
-    og = og_image(t.code)
+    card = og or og_image(t.code)
     out += ['<meta property="og:type" content="website">', '<meta property="og:site_name" content="Zirve">',
             f'<meta property="og:title" content="{html.escape(title)}">',
             f'<meta property="og:description" content="{html.escape(desc)}">',
@@ -428,9 +440,13 @@ def head(t, page, title, desc, *, graph=None, noindex=False, preload=False):
     if url:
         out.append(f'<meta property="og:url" content="{url}">')
     out += [f'<meta property="og:locale:alternate" content="{LANG[c].og_locale}">' for c in langs if c != t.code]
-    out += [f'<meta property="og:image" content="{BASE}/{og}">', '<meta property="og:image:width" content="1200">',
+    if og:
+        alt = html.escape(og_alt or "")
+    else:
+        alt = t.e("og.alt") if card.endswith(t.code + ".jpg") else html.escape(T(SOURCE_LANG)("og.alt"))
+    out += [f'<meta property="og:image" content="{BASE}/{card}">', '<meta property="og:image:width" content="1200">',
             '<meta property="og:image:height" content="630">',
-            f'<meta property="og:image:alt" content="{t.e("og.alt") if og.endswith(t.code + ".jpg") else html.escape(T(SOURCE_LANG)("og.alt"))}">',
+            f'<meta property="og:image:alt" content="{alt}">',
             '<meta name="twitter:card" content="summary_large_image">',
             '<link rel="icon" href="/assets/icon-64.png" sizes="64x64" type="image/png">',
             '<link rel="apple-touch-icon" href="/assets/icon-180.png">']
@@ -541,6 +557,7 @@ def landing(code):
   </div>
 </div></section>
 """
+    out += tree_strip(t)
     steps = "".join(f'<div class="step"><div class="num">{i+1}</div><h3>{html.escape(h)}</h3><p>{html.escape(p)}</p></div>'
                     for i, (h, p) in enumerate(t("home.steps")))
     out += f"""<section id="{ids[0]}"><div class="wrap">
@@ -809,6 +826,7 @@ def games_index(code):
     {crumbs_nav(t, [("Zirve", t.href("home")), (h1, None)])}
     <h1>{html.escape(h1)}</h1>
     <p class="lead">{t.e("games.lead")}</p>
+    <p class="tree-link"><a href="{t.href("tree")}">{t.e("tree.h1")} →</a> {t.e("tree.until")}</p>
     <div class="hero-cta">{badge(t)}</div>
   </div>
 </div></section>
@@ -823,6 +841,75 @@ def games_index(code):
 </main>
 """
     return out + footer(t)
+
+
+# ------------------------------------------------------------------------------------------- New Year tree
+TREE_ART = "assets/shots/tree"        # event illustration (the In-App Event card, no player names): -480/-960.webp
+TREE_OG = "assets/og/tree.jpg"        # 1200×630 crop of the same illustration
+
+
+def tree_open(today):
+    """True until the event's last day (Istanbul) has passed."""
+    return today <= TREE["endsLocalDate"]
+
+
+def tree_picture(t):
+    return (f'<figure class="art"><picture><source type="image/webp" srcset="/{TREE_ART}-480.webp 480w, /{TREE_ART}-960.webp 960w" '
+            f'sizes="(max-width: 860px) 100vw, 780px"><img src="/{TREE_ART}-960.webp" width="960" height="540" '
+            f'fetchpriority="high" decoding="async" alt="{t.e("tree.img_alt")}"></picture></figure>')
+
+
+def tree_page(code):
+    """The New Year tree (plan 30-plan.md §3-A): every sentence comes from the app's own tree texts, the 1.4 What's
+    New or the In-App Event name; numbers from facts.json. WebPage about the app, no Event markup (the event is
+    virtual: Google's Event rich result needs a physical place)."""
+    t = T(code)
+    title, desc, h1 = t("tree.page_title"), t("tree.desc"), t("tree.h1")
+    url = page_url("tree", code)
+    graph = common_nodes(t, url, title, desc, crumbs=[("Zirve", page_url("home", code)), (h1, None)],
+                         image=f"{BASE}/{TREE_ART}-960.webp")
+    out = head(t, "tree", title, desc, graph=graph, og=TREE_OG, og_alt=t("tree.img_alt"))
+    out += nav(t, "tree", [(t.href("games"), t("games.nav")), (t.href("home"), t("nav.back"))])
+    li = lambda xs: "".join(f"<li>{html.escape(x)}</li>" for x in xs)
+    para = lambda *keys: "".join(f"<p>{t.e(k)}</p>" for k in keys if t(k))
+    out += f"""<main id="main" class="doc tree"><div class="wrap">
+<header class="doc-head">
+  {crumbs_nav(t, [("Zirve", t.href("home")), (h1, None)])}
+  <h1>{html.escape(h1)}</h1>
+  <p class="lead">{t.e("tree.intro")}</p>
+  <p>{t.e("tree.summary")}</p>
+  <p class="meta">{t.e("tree.until")}</p>
+  <p class="meta">App Store: <a href="{TREE_EVENT_URL}">“{t.e("tree.event_name")}”</a></p>
+</header>
+{tree_picture(t)}
+<article>
+<h2>{t.e("tree.what_h2")}</h2>
+{para("tree.aka", "tree.ends", "tree.net")}
+<h2>{t.e("tree.earn_h2")}</h2>
+<p>{t.e("tree.earn_camp")}</p>
+<ol>{li(t("tree.camp_names"))}</ol>
+{para("tree.hang_reward", "tree.limits")}
+<h2>{t.e("tree.shop_h2")}</h2>
+{para("tree.shop_p", "tree.shop_note", "tree.no_iap")}
+<h2>{t.e("tree.hang_h2")}</h2>
+<ol class="steps-list">{li(t("tree.hang_steps"))}</ol>
+<h2>{t.e("tree.look_h2")}</h2>
+{para("tree.look_turn", "tree.look_tap")}
+<h2>{t.e("tree.remind_h2")}</h2>
+{para("tree.remind_p")}
+<p class="note"><a href="{t.href("games")}">{t.e("games.nav")} →</a></p>
+</article>
+<div class="tree-cta">{badge(t)}</div>
+</div></main>
+"""
+    return out + footer(t)
+
+
+def tree_strip(t):
+    """Short dated section under the home hero (text and a link only: the home page is over its first-view budget)."""
+    return (f'<section class="tree-strip"><div class="wrap"><div class="tree-card">'
+            f'<h2>{t.e("tree.title")}</h2><p>{t.e("tree.summary")} {t.e("tree.home_p")} {t.e("tree.until")}</p>'
+            f'<p><a href="{t.href("tree")}">{t.e("tree.h1")} →</a></p></div></div></section>\n')
 
 
 # ------------------------------------------------------------------------------------------- press kit
@@ -855,6 +942,8 @@ def press(code):
 <p>{t.e("press.short")}</p>
 <h2>{t.e("press.long_h2")}</h2>
 {long}
+<h2>{t.e("tree.title")}</h2>
+<p>{t.e("tree.lead")} {t.e("tree.until")} <a href="{t.href("tree")}">{t.e("tree.h1")}</a></p>
 <h2>{t.e("press.puzzles_h2")}</h2>
 <ul>{puzzles}</ul>
 <h2>{t.e("press.assets_h2")}</h2>
@@ -964,7 +1053,7 @@ def llms_txt(lastmod):
     updated = max(v["date"] for v in lastmod.values())
     pages = [("Home", "home"), ("Puzzle types", "games")]
     pages += [(f"{t(f'game.name.{k}')}: {t(f'games.{k}')['type']}", f"game.{k}") for k in KINDS]
-    pages += [("Daily tower", "daily"), ("Press kit", "press"), ("Support", "support"), ("Privacy policy", "privacy"),
+    pages += [("New Year tree event", "tree"), ("Daily tower", "daily"), ("Press kit", "press"), ("Support", "support"), ("Privacy policy", "privacy"),
               ("Terms of use", "terms"), ("Delete your account", "delete")]
     lines = ["# Zirve", "", f"> {t('definition')}", "",
              f"{FACTS['storeNames']['en']} is a free iPhone and iPad game by {FACTS['developer']} (Türkiye), released "
@@ -978,6 +1067,12 @@ def llms_txt(lastmod):
              f"- Accessibility labels declared on the App Store: {', '.join(FACTS['accessibilityLabels'])}",
              f"- Languages: {langs}",
              f"- Current version: {LIVE['softwareVersion']}",
+             f"- Seasonal event (version 1.4 and later): New Year tree, one shared 3D tree that every player decorates. "
+             f"Each of the first {TREE['campOrnaments']} camps reached after the event began gives an ornament (a camp every "
+             f"{FACTS['campEveryFloors']} floors); hanging the first camp ornament gives {TREE['participationGems']} gems once; "
+             f"special ornaments and a single top star cost gems; hanging and buying ornaments needs internet. "
+             f"Ends {t.date(TREE['endsLocalDate'])} {TREE['endsLocalTime']} (Istanbul time); after that the tree stays as it is "
+             f"and no more ornaments can be hung or bought. App Store event: \"{T('en')('tree.event_name')}\" ({TREE_EVENT_URL})",
              f"- Not available in: {missing} App Stores",
              f"- App Store: {APP_STORE_URL}",
              f"- Last updated: {updated}", "", "## Pages"]
@@ -1003,7 +1098,7 @@ def stamp(rel, text, code, lastmod, today):
 def renderer(page):
     if page.startswith("game."):
         return lambda c, k=page[5:]: game_page(k, c)
-    return {"home": landing, "daily": daily, "games": games_index, "press": press}.get(page) or (lambda c, d=page: document(d, c))
+    return {"home": landing, "daily": daily, "games": games_index, "press": press, "tree": tree_page}.get(page) or (lambda c, d=page: document(d, c))
 
 
 def build(today):
@@ -1191,10 +1286,13 @@ def check_facts(report):
             p.append(f"unlock camp of {k['id']}: app {unlocks.get(k['id'], 0)} vs facts {k['unlockCamp']}")
     if len(themes["themes"]) != FACTS["worlds"]:
         p.append(f"worlds: app {len(themes['themes'])} vs facts {FACTS['worlds']}")
-    if economy["league"]["tiers"] != FACTS["versions"]["1.1"]["leagueTiers"]:
-        p.append(f"league tiers (1.1): app {economy['league']['tiers']} vs facts")
-    if FACTS["versions"]["1.1"]["leagueTiers"][:len(FACTS["versions"]["1.0"]["leagueTiers"])] != FACTS["versions"]["1.0"]["leagueTiers"]:
-        p.append("league tiers: 1.0 tiers are not the first tiers of 1.1")
+    # The app repo is compared with the live version (`live`), not a fixed one: a later release that changes tiers or
+    # languages must fail here until facts.json says so.
+    live = FACTS["live"]
+    if economy["league"]["tiers"] != LIVE["leagueTiers"]:
+        p.append(f"league tiers ({live}): app {economy['league']['tiers']} vs facts")
+    if LIVE["leagueTiers"][:len(FACTS["versions"]["1.0"]["leagueTiers"])] != FACTS["versions"]["1.0"]["leagueTiers"]:
+        p.append(f"league tiers: 1.0 tiers are not the first tiers of {live}")
     for key in ("size", "promote", "relegate"):
         if economy["league"][key] != FACTS["league"][key]:
             p.append(f"league {key}: app {economy['league'][key]} vs facts {FACTS['league'][key]}")
@@ -1207,15 +1305,15 @@ def check_facts(report):
     if economy["camp"]["everyFloors"] != FACTS["campEveryFloors"]:
         p.append("camp interval differs")
     app_langs, app_strings = xcstrings(repo / "App/Resources/Localizable.xcstrings")
-    if app_langs != set(FACTS["versions"]["1.1"]["appLanguages"]):
-        p.append(f"app languages (1.1): app {sorted(app_langs)} vs facts {sorted(FACTS['versions']['1.1']['appLanguages'])}")
-    unknown = set(FACTS["versions"]["1.1"]["appLanguages"]) - set(LANG)
+    if app_langs != set(LIVE["appLanguages"]):
+        p.append(f"app languages ({live}): app {sorted(app_langs)} vs facts {sorted(LIVE['appLanguages'])}")
+    unknown = set(LIVE["appLanguages"]) - set(LANG)
     if unknown:
         p.append(f"app languages missing from LANGS: {sorted(unknown)}")
     _, design_strings = xcstrings(repo / "Packages/ZirveDesign/Sources/ZirveDesign/Resources/Localizable.xcstrings")
     for code, s in STRINGS.items():
         for key in s.entries:
-            if key.startswith("game.name."):
+            if key.startswith("game.name.") or key == "tree.title":
                 app = app_strings.get((key, code))
             elif key.startswith("tier."):
                 app = design_strings.get((key, code))
@@ -1223,6 +1321,23 @@ def check_facts(report):
                 continue
             if app is not None and s.raw(key) != app:
                 p.append(f"{code} {key}: site '{s.raw(key)}' vs app '{app}'")
+    # New Year tree rules (TreeEventRules.standard, OrnamentCatalog) and its end.
+    tree_src = (repo / "Packages/ZirveCore/Sources/ZirveCore/Events/NewYearTree.swift").read_text()
+    rules = dict(re.findall(r"(campLimit|purchaseLimit|totalLimit|participationGems): (\d+)", tree_src))
+    for app_key, fact_key in (("campLimit", "campOrnaments"), ("purchaseLimit", "purchaseLimit"),
+                              ("totalLimit", "totalLimit"), ("participationGems", "participationGems")):
+        if int(rules.get(app_key, -1)) != TREE[fact_key]:
+            p.append(f"tree {app_key}: app {rules.get(app_key)} vs facts {TREE[fact_key]}")
+    ends = re.search(r"endsAt: Date\(timeIntervalSince1970: ([\d_]+)\)", tree_src)
+    fact_end = datetime.datetime.fromisoformat(TREE["endsAt"].replace("Z", "+00:00"))
+    if not ends or datetime.datetime.fromtimestamp(int(ends.group(1).replace("_", "")), datetime.timezone.utc) != fact_end:
+        p.append(f"tree end: app {ends and ends.group(1)} vs facts {TREE['endsAt']}")
+    istanbul = fact_end + datetime.timedelta(hours=3)
+    if (istanbul.date().isoformat(), istanbul.strftime("%H:%M")) != (TREE["endsLocalDate"], TREE["endsLocalTime"]):
+        p.append("tree end: endsLocalDate/endsLocalTime are not endsAt in Istanbul (UTC+3)")
+    top = re.search(r'id: "top_star", kind: \.top, tier: nil, price: \d+, stock: (\d+)', tree_src)
+    if not top or int(top.group(1)) != TREE["topStarStock"]:
+        p.append(f"tree top star stock: app {top and top.group(1)} vs facts {TREE['topStarStock']}")
     report.check("facts vs app repo", p)
 
 
@@ -1420,6 +1535,14 @@ def main():
         raise SystemExit(1)
     written, pages, _ = build(args.today)
     check_release_flag(report)
+    # The tree page says the event ends on a date; once it has passed, the text must move to the past (plan Ç-bitiş).
+    report.check("New Year tree text matches the date",
+                 [] if tree_open(args.today) else [f"the event ended on {TREE['endsLocalDate']}: rewrite tree.* (ended) and rebuild"],
+                 warn=True)
+    # The tree page's meta description is its two header sentences; keep it short enough not to be cut (SEO V04).
+    report.check("New Year tree description length",
+                 [f"{c}: tree.desc is {n} characters (> 160)" for c in ACTIVE
+                  for n in [len(T(c)("tree.desc"))] if n > 160])
     check_facts(report)
     sizes = check_pages(report, written, pages)
     print(f"live version {FACTS['live']} · published: {', '.join(ACTIVE)} · {len(pages)} pages + 404")

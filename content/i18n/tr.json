@@ -1337,6 +1337,140 @@
   "press.contact_p": {
    "value": "Soruların ya da ek malzeme için yaz:",
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "Yılbaşı ağacı",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "Zirve'de yılbaşı ağacı",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "Yılbaşı Ağacını Birlikte Süsle · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "Herkesin birlikte süslediği ağaçta kamplara ulaştıkça süs kazan ve istediğin yere tak. Bitiş: {treeEnd} (İstanbul saati).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "Yılbaşı Ağacını Birlikte Süsle",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "Bütün oyuncuların süs taktığı ortak bir ağaç. Taktığın süsü herkes adınla birlikte görür.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "Herkesin birlikte süslediği ağaçta kamplara ulaştıkça süs kazan ve istediğin yere tak.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "Bitiş: {treeEnd} (İstanbul saati).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "Ağaç nedir?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "Bitiş: {treeEnd} (İstanbul saati). Sonra ağaç olduğu gibi kalır; yeni süs takılamaz ve alınamaz. Elmasla alıp takmadığın süslerin elması bitişten sonra kendiliğinden iade edilir.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "Süs takmak ve almak için internet gerekli.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "Süs nasıl kazanılır?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "Kuleye tırman: her {campFloors} katta bir kamp var. Etkinlik başladığında ulaştığın en yüksek kamptan sonraki ilk {treeCampOrnaments} kampın her biri 1 kamp süsü verir; kademe sırayla artar:",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "Bronz kamp süsü",
+    "Gümüş kamp süsü",
+    "Altın kamp süsü",
+    "Platin kamp süsü",
+    "Elmas kamp süsü"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "Kişi başı en fazla {treeCampOrnaments} kamp süsü ve {treePurchaseLimit} satın alınan süs, toplam {treeTotalLimit}. Tepe yıldızı bu sınıra dahil değil.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "Özel süsler",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "Ağaç dükkânında özel süsler ve tek bir tepe yıldızı var.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "Süsler elmasla alınır ve yalnızca bu etkinlikte kullanılır. Taktığın süs geri alınamaz ve adınla herkese görünür. Etkinlik bitene kadar takmadığın süsün elması sonra kendiliğinden iade edilir. Tepe süsü sınıra dahil değildir.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "Etkinlik için yeni bir uygulama içi satın alma ürünü yoktur.",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "Süs nasıl takılır?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "Envanterinden bir süs seç ve Süsü tak düğmesine bas.",
+    "Ağaçta boş bir yere dokun; süsün soluk önizlemesi orada görünür. Başka bir yere dokunarak taşıyabilirsin.",
+    "Buraya tak ile onayla. Takılan süs geri alınamaz."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "İlk kamp süsünü taktığında bir kez {treeGems} elmas kazanırsın.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "Ağaçta gezinme",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "Ağacı parmağınla sürükleyerek döndür, iki parmakla yakınlaştır. Yandaki düğmeler de aynı işi yapar.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "Bir süse dokun: adını, kimin taktığını ve ne zaman taktığını görürsün. Uygunsuz bir ad görürsen oradan bildirebilir ya da oyuncuyu engelleyebilirsin.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "Yılbaşı ağacı hatırlatmaları ister misin?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "İstersen Ayarlar'dan ağaç hatırlatmalarını açabilirsin. Yeni bir kamp süsü kazandığında ve etkinlik bitmeden takılmamış süsün kaldığında haber veririz. Etkinlik boyunca en fazla 4 bildirim, 21:00–09:00 arası hiç. İstediğin zaman Ayarlar → Bildirimler'den kapatabilirsin.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "İlk kampına ulaş, süsünü tak, {treeGems} elmas kazan.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "Yılbaşı ağacı – etkinlik çizimi",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve'deki yılbaşı ağacı, iPhone ve iPad için ücretsiz zeka oyunu Zirve'de bütün oyuncuların süs taktığı ortak bir ağaçtır. Taktığın süsü herkes adınla birlikte görür.",
+   "state": "translated"
   }
  }
 }

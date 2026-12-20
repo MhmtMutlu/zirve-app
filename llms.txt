@@ -12,10 +12,11 @@ Zirve: Logic Puzzle Tower is a free iPhone and iPad game by mm-apps (Türkiye), 
 - Modes: tower with camps every 10 floors; daily tower (same 10 floors for everyone, 3 tries); weekly leagues (12 tiers)
 - Accessibility labels declared on the App Store: VoiceOver, Voice Control, Larger Text, Sufficient Contrast, Reduced Motion, Differentiate Without Color Alone
 - Languages: Türkçe, English, Deutsch, Français, Italiano, Español, 日本語, 한국어, 繁體中文, 简体中文, Nederlands, Polski, Svenska, ไทย, Bahasa Indonesia, Українська, Русский
-- Current version: 1.2
+- Current version: 1.4
+- Seasonal event (version 1.4 and later): New Year tree, one shared 3D tree that every player decorates. Each of the first 5 camps reached after the event began gives an ornament (a camp every 10 floors); hanging the first camp ornament gives 100 gems once; special ornaments and a single top star cost gems; hanging and buying ornaments needs internet. Ends 17 January 2027 23:59 (Istanbul time); after that the tree stays as it is and no more ornaments can be hung or bought. App Store event: "Deck the New Year Tree" (https://apps.apple.com/app/id6823998367?eventid=6849551670)
 - Not available in: mainland China, Brazil, Russia, Belarus App Stores
 - App Store: https://apps.apple.com/app/id6823998367
-- Last updated: 2026-12-18
+- Last updated: 2026-12-20
 
 ## Pages
 - [Home](https://zirve.mm-apps.com/en/)
@@ -31,6 +32,7 @@ Zirve: Logic Puzzle Tower is a free iPhone and iPad game by mm-apps (Türkiye), 
 - [Gates: sliding block puzzle](https://zirve.mm-apps.com/en/games/sliding-blocks/)
 - [Lookouts: Star Battle style placement puzzle](https://zirve.mm-apps.com/en/games/lookouts/)
 - [Lights: light every square puzzle](https://zirve.mm-apps.com/en/games/lights/)
+- [New Year tree event](https://zirve.mm-apps.com/en/new-year-tree/)
 - [Daily tower](https://zirve.mm-apps.com/en/daily/)
 - [Press kit](https://zirve.mm-apps.com/en/press/)
 - [Support](https://zirve.mm-apps.com/en/support/)

@@ -1,6 +1,6 @@
 {
   "_doc": "Single source of truth for every fact the site, the JSON-LD, llms.txt and the OG cards state. Release flag: only `live` and versions.<v>.releaseDate change on release day. build.py compares the values marked (app) with the app repo (../zirve or $ZIRVE_APP_REPO) and fails on a mismatch. Plan: zirve/docs/research/SEO_GEO_1_1.md §2.2, §4.9.",
-  "live": "1.2",
+  "live": "1.4",
   "versions": {
     "1.0": {
       "softwareVersion": "1.0",
@@ -19,9 +19,34 @@
       "releaseDate": "2026-11-21",
       "leagueTiers": ["bronze", "silver", "gold", "platinum", "diamond", "master", "legend", "mythic", "titan", "immortal", "champion", "summit"],
       "appLanguages": ["tr", "en", "de", "fr", "it", "es", "ja", "ko", "zh-Hant", "zh-Hans", "nl", "pl", "sv", "th", "id", "uk", "ru"]
+    },
+    "1.3": {
+      "softwareVersion": "1.3",
+      "releaseDate": null,
+      "_releaseDate": "Not recorded in the app repo (only the 27 Nov 2026 submission). Left empty rather than guessed; only the live version needs a date.",
+      "leagueTiers": ["bronze", "silver", "gold", "platinum", "diamond", "master", "legend", "mythic", "titan", "immortal", "champion", "summit"],
+      "appLanguages": ["tr", "en", "de", "fr", "it", "es", "ja", "ko", "zh-Hant", "zh-Hans", "nl", "pl", "sv", "th", "id", "uk", "ru"]
+    },
+    "1.4": {
+      "softwareVersion": "1.4",
+      "releaseDate": "2026-12-19",
+      "leagueTiers": ["bronze", "silver", "gold", "platinum", "diamond", "master", "legend", "mythic", "titan", "immortal", "champion", "summit"],
+      "appLanguages": ["tr", "en", "de", "fr", "it", "es", "ja", "ko", "zh-Hant", "zh-Hans", "nl", "pl", "sv", "th", "id", "uk", "ru"]
     }
   },
   "appStoreId": "6823998367",
+  "newYearTree": {
+    "campOrnaments": 5,
+    "purchaseLimit": 15,
+    "totalLimit": 20,
+    "participationGems": 100,
+    "topStarStock": 1,
+    "endsAt": "2027-01-17T20:59:00Z",
+    "endsLocalDate": "2027-01-17",
+    "endsLocalTime": "23:59",
+    "appStoreEventId": "6849551670"
+  },
+  "_newYearTree": "The New Year tree event (1.4+). Rules from zirve Packages/ZirveCore/Sources/ZirveCore/Events/NewYearTree.swift (TreeEventRules.standard: campLimit, purchaseLimit, totalLimit, participationGems, endsAt; OrnamentCatalog top_star stock); build.py compares them with the app repo. endsLocal* = endsAt in Europe/Istanbul (UTC+3). The start is not stated: in the game it follows a server flag. appStoreEventId: the live In-App Event (verified on apps.apple.com 20 Dec 2026, 2026-12-20T04:00Z to 2027-01-17T20:59Z). After the end the build warns until the page text moves to the past tense.",
   "datePublished": "2026-11-10",
   "developer": "mm-apps",
   "puzzleKinds": [

@@ -1196,6 +1196,140 @@
     "aka": "Es ist eine Variante des Rätsels „Lights Out“ (Licht aus), benannt nach einem Handheld-Spiel aus den 1990er-Jahren. In Zirve ist das Ziel umgekehrt: Bring jedes Feld zum Leuchten."
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "Neujahrsbaum",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "Der Neujahrsbaum in Zirve",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "Schmück den Neujahrsbaum · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "An einem Baum, den alle gemeinsam schmücken, verdienst du an den Lagern Schmuck und hängst ihn auf, wo du willst. Ende: {treeEnd} (Istanbuler Zeit).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "Schmück den Neujahrsbaum",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "Ein gemeinsamer Baum für alle Spieler. Jeder sieht den Schmuck, den du aufhängst, mit deinem Namen.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "An einem Baum, den alle gemeinsam schmücken, verdienst du an den Lagern Schmuck und hängst ihn auf, wo du willst.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "Ende: {treeEnd} (Istanbuler Zeit).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "Was ist der Baum?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "Ende: {treeEnd} (Istanbuler Zeit). Danach bleibt der Baum, wie er ist; es kann kein Schmuck mehr aufgehängt oder gekauft werden. Für gekauften Schmuck, den du nicht aufgehängt hast, bekommst du die Juwelen nach dem Ende automatisch zurück.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "Zum Aufhängen und Kaufen brauchst du Internet.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "Wie bekomme ich Schmuck?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "Kletter den Turm hinauf: Alle {campFloors} Etagen gibt es ein Lager. Jedes der ersten {treeCampOrnaments} Lager über deinem höchsten Lager beim Start des Events gibt 1 Lagerschmuck, jedes Mal eine Stufe höher:",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "Bronze-Lagerschmuck",
+    "Silber-Lagerschmuck",
+    "Gold-Lagerschmuck",
+    "Platin-Lagerschmuck",
+    "Diamant-Lagerschmuck"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "Pro Spieler höchstens {treeCampOrnaments} Lagerschmuck und {treePurchaseLimit} gekaufte, insgesamt {treeTotalLimit}. Der Spitzenstern zählt nicht mit.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "Besonderer Schmuck",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "Im Baumladen gibt es besonderen Schmuck und einen einzigen Spitzenstern.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "Schmuck kostet Juwelen und gilt nur für dieses Event. Aufgehängter Schmuck kann nicht zurückgenommen werden und zeigt allen deinen Namen. Für Schmuck, den du bis zum Ende nicht aufgehängt hast, bekommst du die Juwelen danach automatisch zurück. Die Baumspitze zählt nicht zum Limit.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "Wie hänge ich Schmuck auf?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "Wähle einen Schmuck in deinem Inventar und tippe auf „Schmuck aufhängen“.",
+    "Tippe auf eine freie Stelle am Baum; dort erscheint eine blasse Vorschau deines Schmucks. Tippe woanders hin, um ihn zu verschieben.",
+    "Bestätige mit „Hier aufhängen“. Aufgehängter Schmuck kann nicht zurückgenommen werden."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "Häng deinen ersten Lagerschmuck auf und erhalte einmalig {treeGems} Edelsteine.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "Den Baum ansehen",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "Zieh, um den Baum zu drehen, und zoome mit zwei Fingern. Die Tasten an der Seite tun dasselbe.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "Tippe auf einen Schmuck, um seinen Namen zu sehen und wer ihn wann aufgehängt hat. Ist ein Name unangemessen, kannst du ihn dort melden oder den Spieler blockieren.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "Erinnerungen zum Neujahrsbaum?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "Baum-Erinnerungen kannst du in den Einstellungen einschalten. Wir sagen dir Bescheid, wenn du einen neuen Lagerschmuck bekommst, und vor Eventende, falls noch Schmuck aufzuhängen ist. Höchstens 4 Mitteilungen im Event, nie zwischen 21:00 und 09:00. Jederzeit abschaltbar unter Einstellungen → Mitteilungen.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "Erreiche dein erstes Lager, häng deinen Schmuck auf und verdiene {treeGems} Juwelen.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "Neujahrsbaum – Event-Illustration",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve ist ein kostenloses Logik-Rätselspiel für iPhone und iPad von mm-apps, einem unabhängigen Entwickler aus der Türkei. Ein gemeinsamer Baum für alle Spieler. Jeder sieht den Schmuck, den du aufhängst, mit deinem Namen.",
+   "state": "translated"
   }
  }
 }

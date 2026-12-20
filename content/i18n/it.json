@@ -1196,6 +1196,140 @@
     "aka": "È una versione del rompicapo noto come lights out (luci spente), dal nome di un gioco elettronico portatile degli anni '90. In Zirve l'obiettivo è al contrario: accendere tutte le caselle."
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "Albero di Capodanno",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "L'albero di Capodanno in Zirve",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "Decora l'albero di Capodanno · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "Su un albero decorato da tutti, ottieni decorazioni raggiungendo i campi e appendile dove vuoi. Fine: {treeEnd} (ora di Istanbul).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "Decora l'albero di Capodanno",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "Un albero condiviso da tutti i giocatori. Tutti vedono le decorazioni che appendi, con il tuo nome.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "Su un albero decorato da tutti, ottieni decorazioni raggiungendo i campi e appendile dove vuoi.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "Fine: {treeEnd} (ora di Istanbul).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "Che cos'è l'albero?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "Fine: {treeEnd} (ora di Istanbul). Poi l'albero resta così com'è; non si possono più appendere né comprare decorazioni. Le gemme delle decorazioni comprate ma non appese ti vengono restituite in automatico dopo la fine.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "Per appendere e comprare decorazioni serve internet.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "Come ottengo le decorazioni?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "Scala la torre: c'è un campo ogni {campFloors} piani. Ognuno dei primi {treeCampOrnaments} campi sopra il campo più alto che avevi raggiunto all'inizio dell'evento dà 1 decorazione del campo, di un livello più alto ogni volta:",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "Decorazione del campo bronzo",
+    "Decorazione del campo argento",
+    "Decorazione del campo oro",
+    "Decorazione del campo platino",
+    "Decorazione del campo diamante"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "Per giocatore: al massimo {treeCampOrnaments} decorazioni del campo e {treePurchaseLimit} comprate, {treeTotalLimit} in tutto. La stella di punta non conta.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "Decorazioni speciali",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "Nel negozio dell'albero ci sono decorazioni speciali e un'unica stella di punta.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "Le decorazioni costano gemme e valgono solo per questo evento. Una decorazione appesa non può essere ripresa e mostra il tuo nome a tutti. Le gemme di una decorazione non appesa entro la fine ti vengono poi restituite in automatico. Il puntale non conta nel limite.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "Come appendo una decorazione?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "Scegli una decorazione nel tuo inventario e tocca \"Appendi la decorazione\".",
+    "Tocca un punto libero dell'albero; lì compare un'anteprima sbiadita della decorazione. Tocca altrove per spostarla.",
+    "Conferma con \"Appendi qui\". Una decorazione appesa non si può riprendere."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "Appendi la tua prima decorazione del campo per ottenere {treeGems} gemme, una sola volta.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "Esplorare l'albero",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "Trascina per girare l'albero e pizzica per lo zoom. I pulsanti a lato fanno lo stesso.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "Tocca una decorazione per vedere il nome, chi l'ha appesa e quando. Se un nome è inappropriato, da lì puoi segnalarlo o bloccare il giocatore.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "Vuoi i promemoria dell'albero di Capodanno?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "Se vuoi, attiva i promemoria dell'albero nelle Impostazioni. Ti avvisiamo quando ottieni una nuova decorazione del campo e, prima della fine dell'evento, se hai ancora decorazioni da appendere. Al massimo 4 notifiche durante l'evento, mai tra le 21:00 e le 09:00. Puoi disattivarle quando vuoi in Impostazioni → Notifiche.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "Raggiungi il tuo primo campo, appendi la decorazione e guadagna {treeGems} gemme.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "Albero di Capodanno – illustrazione dell'evento",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve è un gioco di rompicapi logici gratuito per iPhone e iPad creato da mm-apps, sviluppatore indipendente in Turchia. Un albero condiviso da tutti i giocatori. Tutti vedono le decorazioni che appendi, con il tuo nome.",
+   "state": "translated"
   }
  }
 }

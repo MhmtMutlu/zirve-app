@@ -1,23 +1,23 @@
 {
  "": {
-  "date": "2026-11-21",
-  "hash": "fbde927df1eb0edc"
+  "date": "2026-12-20",
+  "hash": "fc605273288f03cb"
  },
  "404.html": {
   "date": "2026-11-16",
   "hash": "04406e2e28c58dc5"
  },
  "basin/": {
-  "date": "2026-11-21",
-  "hash": "54d80c72976f64df"
+  "date": "2026-12-20",
+  "hash": "e1bb0248b1e96711"
  },
  "daily/": {
   "date": "2026-11-16",
   "hash": "63def245238d8675"
  },
  "de/": {
-  "date": "2026-11-21",
-  "hash": "d1c4fb09dd0264f2"
+  "date": "2026-12-20",
+  "hash": "7264e24e0d7c5e3c"
  },
  "de/daily/": {
   "date": "2026-11-16",
@@ -28,8 +28,8 @@
   "hash": "6c3d6ac55c31acb3"
  },
  "de/games/": {
-  "date": "2026-11-16",
-  "hash": "9fc9beb15573d938"
+  "date": "2026-12-20",
+  "hash": "43eb4d7b372db670"
  },
  "de/games/arrows/": {
   "date": "2026-11-16",
@@ -75,6 +75,10 @@
   "date": "2026-11-16",
   "hash": "f27c33d891b66a14"
  },
+ "de/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "303262ad6dfbd2c9"
+ },
  "de/privacy/": {
   "date": "2026-12-18",
   "hash": "000ea8ad3c654a89"
@@ -92,8 +96,8 @@
   "hash": "edd6a5277ee3a6a6"
  },
  "en/": {
-  "date": "2026-11-21",
-  "hash": "263aba2b7e8d2973"
+  "date": "2026-12-20",
+  "hash": "d9a265a440a3926b"
  },
  "en/daily/": {
   "date": "2026-11-16",
@@ -104,8 +108,8 @@
   "hash": "97a3704819742432"
  },
  "en/games/": {
-  "date": "2026-11-16",
-  "hash": "1355ae7b3672d047"
+  "date": "2026-12-20",
+  "hash": "3b4bee9c563b8fdb"
  },
  "en/games/arrows/": {
   "date": "2026-11-16",
@@ -151,9 +155,13 @@
   "date": "2026-11-16",
   "hash": "43b018b2f43a0afb"
  },
+ "en/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "b4d8f3ca4f1fcdfd"
+ },
  "en/press/": {
-  "date": "2026-11-21",
-  "hash": "58bb4ccb4d765a23"
+  "date": "2026-12-20",
+  "hash": "649a0888b3592412"
  },
  "en/privacy/": {
   "date": "2026-12-18",
@@ -168,8 +176,8 @@
   "hash": "62917e573d416f4a"
  },
  "es/": {
-  "date": "2026-11-21",
-  "hash": "3525d6950a8af6f8"
+  "date": "2026-12-20",
+  "hash": "fc28d25f89847659"
  },
  "es/daily/": {
   "date": "2026-11-16",
@@ -180,8 +188,8 @@
   "hash": "d06e1503c1a1d8ca"
  },
  "es/games/": {
-  "date": "2026-11-16",
-  "hash": "aa5e4195900365a3"
+  "date": "2026-12-20",
+  "hash": "ad2af743432a74d9"
  },
  "es/games/arrows/": {
   "date": "2026-11-16",
@@ -227,6 +235,10 @@
   "date": "2026-11-16",
   "hash": "d7fd7f606d0c3eec"
  },
+ "es/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "228622f19682d055"
+ },
  "es/privacy/": {
   "date": "2026-12-18",
   "hash": "a90ae493b2f7f23b"
@@ -240,8 +252,8 @@
   "hash": "32589667e845613a"
  },
  "fr/": {
-  "date": "2026-11-21",
-  "hash": "0752e22cfd2ad7de"
+  "date": "2026-12-20",
+  "hash": "f1f66a9af6d95c58"
  },
  "fr/daily/": {
   "date": "2026-11-16",
@@ -252,8 +264,8 @@
   "hash": "111a1eeb5980a32d"
  },
  "fr/games/": {
-  "date": "2026-11-16",
-  "hash": "62bdad028501224e"
+  "date": "2026-12-20",
+  "hash": "414031c5ea7c7a6e"
  },
  "fr/games/arrows/": {
   "date": "2026-11-16",
@@ -299,6 +311,10 @@
   "date": "2026-11-16",
   "hash": "357af36e52f7eeb0"
  },
+ "fr/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "c16ac884fe229d24"
+ },
  "fr/privacy/": {
   "date": "2026-12-18",
   "hash": "ed9b5c1634fe3967"
@@ -320,8 +336,8 @@
   "hash": "65b72a91160957aa"
  },
  "id/": {
-  "date": "2026-11-21",
-  "hash": "1ce199bbfd7f3f48"
+  "date": "2026-12-20",
+  "hash": "d6241afa7c9d7f42"
  },
  "id/daily/": {
   "date": "2026-11-16",
@@ -332,8 +348,8 @@
   "hash": "000db4e1ab2f5a4b"
  },
  "id/games/": {
-  "date": "2026-11-16",
-  "hash": "10501ad598d446f4"
+  "date": "2026-12-20",
+  "hash": "f92e8c7908330cf7"
  },
  "id/games/arrows/": {
   "date": "2026-11-16",
@@ -379,6 +395,10 @@
   "date": "2026-11-16",
   "hash": "22ce30e007f13426"
  },
+ "id/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "b935449958f49709"
+ },
  "id/privacy/": {
   "date": "2026-12-18",
   "hash": "91fb28192753d222"
@@ -392,8 +412,8 @@
   "hash": "02f2fd818efca531"
  },
  "it/": {
-  "date": "2026-11-21",
-  "hash": "fd8e0d7b6391ca18"
+  "date": "2026-12-20",
+  "hash": "ba17983884fa1e36"
  },
  "it/daily/": {
   "date": "2026-11-16",
@@ -404,8 +424,8 @@
   "hash": "d1fcb7c9d95bca91"
  },
  "it/games/": {
-  "date": "2026-11-16",
-  "hash": "2b43fd9d06b77bdf"
+  "date": "2026-12-20",
+  "hash": "c0d424c845f81f81"
  },
  "it/games/arrows/": {
   "date": "2026-11-16",
@@ -451,6 +471,10 @@
   "date": "2026-11-16",
   "hash": "5c6e66a1c38ce794"
  },
+ "it/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "d56734c14268fd7f"
+ },
  "it/privacy/": {
   "date": "2026-12-18",
   "hash": "0c6435797b52b6f1"
@@ -464,8 +488,8 @@
   "hash": "1c4659a31d661b7d"
  },
  "ja/": {
-  "date": "2026-11-21",
-  "hash": "e6ca4891803c2fa3"
+  "date": "2026-12-20",
+  "hash": "effa71683d01dd73"
  },
  "ja/daily/": {
   "date": "2026-11-16",
@@ -476,8 +500,8 @@
   "hash": "9824eec3428f1be3"
  },
  "ja/games/": {
-  "date": "2026-11-16",
-  "hash": "804a27e8988fec3a"
+  "date": "2026-12-20",
+  "hash": "280ee83baa8edbf5"
  },
  "ja/games/arrows/": {
   "date": "2026-11-16",
@@ -523,6 +547,10 @@
   "date": "2026-11-16",
   "hash": "ef28b43a6044a259"
  },
+ "ja/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "a9d6eb59701fba6f"
+ },
  "ja/privacy/": {
   "date": "2026-12-18",
   "hash": "a6f6fa27c726bbcb"
@@ -536,8 +564,8 @@
   "hash": "c74c9cca27f480eb"
  },
  "ko/": {
-  "date": "2026-11-21",
-  "hash": "7ebc6a2f2bf3b4f5"
+  "date": "2026-12-20",
+  "hash": "68147e03d05eddac"
  },
  "ko/daily/": {
   "date": "2026-11-16",
@@ -548,8 +576,8 @@
   "hash": "68b04ea98673e805"
  },
  "ko/games/": {
-  "date": "2026-11-16",
-  "hash": "2d4ab9634974a4a6"
+  "date": "2026-12-20",
+  "hash": "68656be34cc4c477"
  },
  "ko/games/arrows/": {
   "date": "2026-11-16",
@@ -595,6 +623,10 @@
   "date": "2026-11-16",
   "hash": "49e6b593a93edf04"
  },
+ "ko/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "094ad09080c0e73f"
+ },
  "ko/privacy/": {
   "date": "2026-12-18",
   "hash": "a9e0fa221d07034f"
@@ -616,8 +648,8 @@
   "hash": "a04fc91ae078a1e0"
  },
  "nl/": {
-  "date": "2026-11-21",
-  "hash": "8cc37bec07651261"
+  "date": "2026-12-20",
+  "hash": "37ca0c0d9cdbc8c8"
  },
  "nl/daily/": {
   "date": "2026-11-16",
@@ -628,8 +660,8 @@
   "hash": "ad4c7cf8cf1e7d8b"
  },
  "nl/games/": {
-  "date": "2026-11-16",
-  "hash": "c88846b86c837f2f"
+  "date": "2026-12-20",
+  "hash": "2f0adf273761dce6"
  },
  "nl/games/arrows/": {
   "date": "2026-11-16",
@@ -675,6 +707,10 @@
   "date": "2026-11-16",
   "hash": "b01fb219a60a9660"
  },
+ "nl/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "52a0106e1a860f03"
+ },
  "nl/privacy/": {
   "date": "2026-12-18",
   "hash": "4534e4a1ae4309b2"
@@ -688,8 +724,8 @@
   "hash": "4e825d5f56621669"
  },
  "oyunlar/": {
-  "date": "2026-11-16",
-  "hash": "a82f91110fa282ff"
+  "date": "2026-12-20",
+  "hash": "54374213a923388e"
  },
  "oyunlar/akis/": {
   "date": "2026-11-16",
@@ -736,8 +772,8 @@
   "hash": "34d5caeb75b28fb0"
  },
  "pl/": {
-  "date": "2026-11-21",
-  "hash": "8256503704d4f86a"
+  "date": "2026-12-20",
+  "hash": "87e677ba7056fa22"
  },
  "pl/daily/": {
   "date": "2026-11-16",
@@ -748,8 +784,8 @@
   "hash": "8b53417a5f9ae32a"
  },
  "pl/games/": {
-  "date": "2026-11-16",
-  "hash": "82d5f1177babfa17"
+  "date": "2026-12-20",
+  "hash": "4758793ba4cd72de"
  },
  "pl/games/arrows/": {
   "date": "2026-11-16",
@@ -795,6 +831,10 @@
   "date": "2026-11-16",
   "hash": "d6c18ed1ce8af622"
  },
+ "pl/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "a3fb389940d1a8a6"
+ },
  "pl/privacy/": {
   "date": "2026-12-18",
   "hash": "4a6b08485f867717"
@@ -808,8 +848,8 @@
   "hash": "61a88cf25bf8e821"
  },
  "ru/": {
-  "date": "2026-11-21",
-  "hash": "14097a5f56a88142"
+  "date": "2026-12-20",
+  "hash": "4132afa02da3ac2a"
  },
  "ru/daily/": {
   "date": "2026-11-16",
@@ -820,8 +860,8 @@
   "hash": "80303e70f453886c"
  },
  "ru/games/": {
-  "date": "2026-11-16",
-  "hash": "7de9ca773ac8f10c"
+  "date": "2026-12-20",
+  "hash": "1f79f9ad37deb30a"
  },
  "ru/games/arrows/": {
   "date": "2026-11-16",
@@ -867,6 +907,10 @@
   "date": "2026-11-16",
   "hash": "65f417d409b41adf"
  },
+ "ru/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "4833f26857055a20"
+ },
  "ru/privacy/": {
   "date": "2026-12-18",
   "hash": "b0e8939d26f7be7c"
@@ -880,8 +924,8 @@
   "hash": "1de480cabb989500"
  },
  "sv/": {
-  "date": "2026-11-21",
-  "hash": "02adc561fd0a1d59"
+  "date": "2026-12-20",
+  "hash": "ea4f4e8f73a95e1d"
  },
  "sv/daily/": {
   "date": "2026-11-16",
@@ -892,8 +936,8 @@
   "hash": "034e310f2a1789b7"
  },
  "sv/games/": {
-  "date": "2026-11-16",
-  "hash": "4947b839badd57fc"
+  "date": "2026-12-20",
+  "hash": "0e9eda9a9acd2445"
  },
  "sv/games/arrows/": {
   "date": "2026-11-16",
@@ -939,6 +983,10 @@
   "date": "2026-11-16",
   "hash": "eaba0fd3d647d098"
  },
+ "sv/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "f72679e7f69a0148"
+ },
  "sv/privacy/": {
   "date": "2026-12-18",
   "hash": "d3fb62b9bca7af40"
@@ -952,8 +1000,8 @@
   "hash": "8983f5f7c14255ae"
  },
  "th/": {
-  "date": "2026-11-21",
-  "hash": "4ac4c644b41957ff"
+  "date": "2026-12-20",
+  "hash": "1c82d9a239d65389"
  },
  "th/daily/": {
   "date": "2026-11-16",
@@ -964,8 +1012,8 @@
   "hash": "a3c953582fcd896e"
  },
  "th/games/": {
-  "date": "2026-11-16",
-  "hash": "7b8311ca8e435302"
+  "date": "2026-12-20",
+  "hash": "9125b77d0b1d5fa5"
  },
  "th/games/arrows/": {
   "date": "2026-11-16",
@@ -1011,6 +1059,10 @@
   "date": "2026-11-16",
   "hash": "141893b816ced56b"
  },
+ "th/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "a0e54d314167e69c"
+ },
  "th/privacy/": {
   "date": "2026-12-18",
   "hash": "c1f48c9b2ac4f956"
@@ -1024,8 +1076,8 @@
   "hash": "394feb27bc57e41e"
  },
  "uk/": {
-  "date": "2026-11-21",
-  "hash": "f5585ebcb38149f2"
+  "date": "2026-12-20",
+  "hash": "2afbdf63c04ed15e"
  },
  "uk/daily/": {
   "date": "2026-11-16",
@@ -1036,8 +1088,8 @@
   "hash": "e9848502fe5f8b07"
  },
  "uk/games/": {
-  "date": "2026-11-16",
-  "hash": "170f676cf84824c1"
+  "date": "2026-12-20",
+  "hash": "e96dbf07202e99f5"
  },
  "uk/games/arrows/": {
   "date": "2026-11-16",
@@ -1083,6 +1135,10 @@
   "date": "2026-11-16",
   "hash": "f07504d4add652f4"
  },
+ "uk/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "c2e449bc23d0eb15"
+ },
  "uk/privacy/": {
   "date": "2026-12-18",
   "hash": "29810d12038858a4"
@@ -1095,9 +1151,13 @@
   "date": "2026-12-18",
   "hash": "10e10c0552875148"
  },
+ "yilbasi-agaci/": {
+  "date": "2026-12-20",
+  "hash": "5e2e4882d7d91e86"
+ },
  "zh-hans/": {
-  "date": "2026-11-21",
-  "hash": "a0906a8b8e08c4f6"
+  "date": "2026-12-20",
+  "hash": "cd23e0b2777dac29"
  },
  "zh-hans/daily/": {
   "date": "2026-11-16",
@@ -1108,8 +1168,8 @@
   "hash": "462bc564d364bec4"
  },
  "zh-hans/games/": {
-  "date": "2026-11-16",
-  "hash": "317e16829bcbb8d5"
+  "date": "2026-12-20",
+  "hash": "cdbe5ea6c82a9a0f"
  },
  "zh-hans/games/arrows/": {
   "date": "2026-11-16",
@@ -1155,6 +1215,10 @@
   "date": "2026-11-16",
   "hash": "a5c19cac34ad3781"
  },
+ "zh-hans/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "a2d0cd0c8582cec5"
+ },
  "zh-hans/privacy/": {
   "date": "2026-12-18",
   "hash": "c5861fce80ac4d59"
@@ -1168,8 +1232,8 @@
   "hash": "20f496dbea5eeff9"
  },
  "zh-hant/": {
-  "date": "2026-11-21",
-  "hash": "fcb199de6b53549e"
+  "date": "2026-12-20",
+  "hash": "b0d8855caea5d331"
  },
  "zh-hant/daily/": {
   "date": "2026-11-16",
@@ -1180,8 +1244,8 @@
   "hash": "bfada80851d7c049"
  },
  "zh-hant/games/": {
-  "date": "2026-11-16",
-  "hash": "01f7af2508026801"
+  "date": "2026-12-20",
+  "hash": "e0436ef08260dfba"
  },
  "zh-hant/games/arrows/": {
   "date": "2026-11-16",
@@ -1226,6 +1290,10 @@
  "zh-hant/games/sliding-blocks/": {
   "date": "2026-11-16",
   "hash": "750141e5de8f2898"
+ },
+ "zh-hant/new-year-tree/": {
+  "date": "2026-12-20",
+  "hash": "7123cb970fb6d497"
  },
  "zh-hant/privacy/": {
   "date": "2026-12-18",

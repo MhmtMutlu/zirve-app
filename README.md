@@ -15,6 +15,7 @@ GitHub Pages ile yayınlanır: <https://zirve.mm-apps.com/>
 | Bulmacalar (11 türün dizini) | `/oyunlar/` | `/en/games/` |
 | Oyun sayfası ×11 (kurallar, ipuçları, gerçek ekran görüntüsü) | `/oyunlar/<tr-slug>/` | `/en/games/<slug>/` |
 | Basın kiti (yalnızca tr, en) | `/basin/` | `/en/press/` |
+| Yılbaşı ağacı etkinliği (yılsız, kalıcı adres; her aralık güncellenir) | `/yilbasi-agaci/` | `/en/new-year-tree/` |
 
 Diğer diller İngilizce yolları kendi önekleriyle kullanır (`/de/games/arrows/`). Oyun slug'ları `build.py` → `GAME_SLUGS`;
 yalnızca bazı dillerde olan sayfalar `PAGE_LANGS`. Oyun sayfasının kuralları `home.games`'ten (uygulamanın nasıl oynanır
@@ -58,6 +59,14 @@ bir gövde uyarısı `data/lint-allow.json`'a `{"page", "phrase", "reason"}` ola
 adları, JSON-LD `softwareVersion`/`inLanguage`, `llms.txt` birlikte değişir. OG görselleri sayı içeriyorsa
 `scripts/og.swift` yeniden çalıştırılır.
 
+### Yılbaşı ağacı (1.4)
+Metinler `tree.*` anahtarlarında, 17 dilde; yalnızca uygulamanın ağaç metinlerinden (`Localizable.xcstrings` `tree.*`,
+`notify.offer.tree.*`), yayımlanan 1.4 What's New'dan ve In-App Event adından derlendi; sayılar ve bitiş
+`facts.json → newYearTree`'den gelir ve derleme bunları uygulama deposundaki `NewYearTree.swift` ile karşılaştırır
+(`tree.title` de String Catalog ile). Etkinlik sayfası `Event` işaretlemesi taşımaz (sanal etkinlik). Bitiş günü
+(`endsLocalDate`) geçince derleme uyarır: `tree.*` metni geçmiş zamana çevrilip yeniden derlenir; sayfa kalır (404 ya da
+noindex yok), ana sayfa şeridi kaldırılabilir.
+
 ### Yeni dil eklemek
 1. `content/i18n/<kod>.json`: `tr.json`'daki bütün anahtarlar, `state: "translated"` (oyun ve kademe adları uygulamanın
    String Catalog'undakiyle aynı olmalı; derleme karşılaştırır).
@@ -75,6 +84,9 @@ adları, JSON-LD `softwareVersion`/`inLanguage`, `llms.txt` birlikte değişir. 
 - `badges.sh`: Apple rozetlerini yeniden indirir.
 - `og.swift`: OG görselleri (`swiftc -O scripts/og.swift -o /tmp/zirve-og && /tmp/zirve-og ../zirve/App/Resources/Fonts assets/og/manifest.json`).
 - Ekran görüntüleri `assets/shots/` (iPhone 17 Pro simülatörü, `-ZirveDebugCleanUI`, 9:41 durum çubuğu, WebP).
+- Yılbaşı ağacı görselleri (uygulama deposundaki In-App Event kartından; oyuncu adı yok): `cwebp -q 78 -resize 960 540`
+  ve `-resize 480 270` → `assets/shots/tree-960.webp`, `tree-480.webp`; OG `sips --resampleWidth 1200` +
+  `--cropToHeightWidth 630 1200` → `assets/og/tree.jpg`.
 - `game-shots.sh`: oyun sayfalarının ekran görüntüleri, her dilde (`assets/shots/games/<dil>/<tür>.webp`, 603 px),
   uygulama deposunun mağaza ham görüntülerinden (`docs/store/screenshots/raw/<dil>/iphone-6.9/game-<tür>.jpg`).
 

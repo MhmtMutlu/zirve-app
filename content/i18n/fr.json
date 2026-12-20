@@ -1196,6 +1196,140 @@
     "aka": "C'est une version du casse-tête connu sous le nom de lights out (« éteindre les lumières »), d'après un jeu électronique de poche des années 1990. Dans Zirve, le but est inversé : allumer toutes les cases."
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "Sapin du Nouvel An",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "Le sapin du Nouvel An dans Zirve",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "Décorons le sapin du Nouvel An · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "Sur un sapin décoré par tout le monde, gagne des décorations en atteignant les camps et accroche-les où tu veux. Fin : {treeEnd} (heure d'Istanbul).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "Décorons le sapin du Nouvel An",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "Un sapin partagé par tous les joueurs. Tout le monde voit les décorations que tu accroches, avec ton nom.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "Sur un sapin décoré par tout le monde, gagne des décorations en atteignant les camps et accroche-les où tu veux.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "Fin : {treeEnd} (heure d'Istanbul).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "C'est quoi, le sapin ?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "Fin : {treeEnd} (heure d'Istanbul). Ensuite, le sapin reste tel quel ; plus aucune décoration ne peut être accrochée ni achetée. Les gemmes des décorations achetées mais pas accrochées te sont rendues automatiquement après la fin.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "Accrocher et acheter des décorations nécessite internet.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "Comment obtenir des décorations ?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "Grimpe la tour : il y a un camp tous les {campFloors} étages. Chacun des {treeCampOrnaments} premiers camps au-dessus du plus haut camp que tu avais atteint au début de l'événement donne 1 décoration de camp, d'un rang plus élevé à chaque fois :",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "Décoration de camp bronze",
+    "Décoration de camp argent",
+    "Décoration de camp or",
+    "Décoration de camp platine",
+    "Décoration de camp diamant"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "Par joueur : {treeCampOrnaments} décorations de camp et {treePurchaseLimit} achetées au maximum, {treeTotalLimit} en tout. L'étoile du sommet ne compte pas.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "Décorations spéciales",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "La boutique du sapin propose des décorations spéciales et une seule étoile du sommet.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "Les décorations coûtent des gemmes et ne servent que pendant cet événement. Une décoration accrochée ne peut pas être reprise et montre ton nom à tous. Les gemmes d'une décoration non accrochée à la fin te sont ensuite rendues automatiquement. Le cimier ne compte pas dans la limite.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "Comment accrocher une décoration ?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "Choisis une décoration dans ton inventaire et touche « Accrocher la décoration ».",
+    "Touche un emplacement libre sur le sapin ; un aperçu pâle de ta décoration y apparaît. Touche ailleurs pour la déplacer.",
+    "Confirme avec « Accrocher ici ». Une décoration accrochée ne peut pas être reprise."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "Accroche ta première décoration de camp pour gagner {treeGems} gemmes, une seule fois.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "Explorer le sapin",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "Fais glisser pour tourner le sapin et pince pour zoomer. Les boutons sur le côté font pareil.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "Touche une décoration pour voir son nom, qui l'a accrochée et quand. Si un nom est inapproprié, tu peux le signaler ou bloquer le joueur depuis là.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "Des rappels pour le sapin du Nouvel An ?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "Active les rappels du sapin dans les Réglages si tu veux. On te prévient quand tu gagnes une nouvelle décoration de camp et, avant la fin de l'événement, s'il te reste des décorations à accrocher. 4 notifications au plus pendant l'événement, jamais entre 21:00 et 09:00. Désactivable à tout moment dans Réglages → Notifications.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "Atteins ton premier camp, accroche ta décoration et gagne {treeGems} gemmes.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "Sapin du Nouvel An – illustration de l'événement",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve est un jeu de logique gratuit pour iPhone et iPad, créé par mm-apps, un développeur indépendant en Turquie. Un sapin partagé par tous les joueurs. Tout le monde voit les décorations que tu accroches, avec ton nom.",
+   "state": "translated"
   }
  }
 }

@@ -1196,6 +1196,140 @@
     "aka": "To odmiana łamigłówki znanej jako lights out („zgaś światła”), nazwanej tak od przenośnej gry elektronicznej z lat 90. W Zirve cel jest odwrotny: zapal wszystkie pola."
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "Noworoczne drzewko",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "Noworoczne drzewko w Zirve",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "Udekoruj noworoczne drzewko · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "Na drzewku, które wszyscy ozdabiają razem, zdobywaj ozdoby w obozach i wieszaj je, gdzie chcesz. Koniec: {treeEnd} (czas w Stambule).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "Udekoruj noworoczne drzewko",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "Jedno wspólne drzewko wszystkich graczy. Wszyscy widzą ozdoby, które wieszasz, razem z twoją nazwą.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "Na drzewku, które wszyscy ozdabiają razem, zdobywaj ozdoby w obozach i wieszaj je, gdzie chcesz.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "Koniec: {treeEnd} (czas w Stambule).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "Czym jest drzewko?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "Koniec: {treeEnd} (czas w Stambule). Potem drzewko zostaje takie, jakie jest; nie można już wieszać ani kupować ozdób. Klejnoty za kupione, ale niepowieszone ozdoby wrócą do ciebie automatycznie po zakończeniu.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "Wieszanie i kupowanie ozdób wymaga internetu.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "Jak zdobyć ozdoby?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "Wspinaj się na wieżę: obóz jest co {campFloors} pięter. Każdy z pierwszych obozów ({treeCampOrnaments}) powyżej najwyższego obozu, do którego doszedłeś przed startem wydarzenia, daje 1 ozdobę obozową, za każdym razem wyższego poziomu:",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "Brązowa ozdoba z obozu",
+    "Srebrna ozdoba z obozu",
+    "Złota ozdoba z obozu",
+    "Platynowa ozdoba z obozu",
+    "Diamentowa ozdoba z obozu"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "Na gracza maksymalnie: ozdoby obozowe – {treeCampOrnaments}, kupione – {treePurchaseLimit}, razem – {treeTotalLimit}. Gwiazda na czubek się nie liczy.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "Ozdoby specjalne",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "W sklepie drzewka są specjalne ozdoby i jedna jedyna gwiazda na czubek.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "Ozdoby kosztują klejnoty i działają tylko w tym wydarzeniu. Powieszonej ozdoby nie można zdjąć, a wszyscy widzą przy niej twoją nazwę. Klejnoty za ozdobę niepowieszoną do końca wydarzenia wrócą potem do ciebie automatycznie. Czubek nie wlicza się do limitu.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "Jak powiesić ozdobę?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "Wybierz ozdobę z ekwipunku i stuknij „Powieś ozdobę”.",
+    "Stuknij wolne miejsce na drzewku; pojawi się tam blady podgląd ozdoby. Stuknij gdzie indziej, aby ją przesunąć.",
+    "Potwierdź przyciskiem „Powieś tutaj”. Powieszonej ozdoby nie można zdjąć."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "Powieś pierwszą ozdobę obozową, a jednorazowo dostaniesz klejnoty: {treeGems}.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "Oglądanie drzewka",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "Przeciągnij, aby obrócić drzewko, i zsuń lub rozsuń palce, aby przybliżyć. Przyciski z boku działają tak samo.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "Stuknij ozdobę, aby zobaczyć jej nazwę, kto ją powiesił i kiedy. Jeśli nazwa jest niestosowna, możesz ją tam zgłosić albo zablokować gracza.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "Chcesz przypomnienia o noworocznym drzewku?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "Jeśli chcesz, włącz przypomnienia o drzewku w Ustawieniach. Damy znać, gdy zdobędziesz nową ozdobę obozową, oraz przed końcem wydarzenia, jeśli zostaną ci niepowieszone ozdoby. Najwyżej 4 powiadomienia w czasie wydarzenia, nigdy między 21:00 a 09:00. Wyłączysz je w każdej chwili w Ustawienia → Powiadomienia.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "Dotrzyj do pierwszego obozu, powieś ozdobę i zdobądź {treeGems} klejnotów.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "Noworoczne drzewko – ilustracja wydarzenia",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve to darmowa gra logiczna na iPhone'a i iPada od mm-apps, niezależnego dewelopera z Turcji. Jedno wspólne drzewko wszystkich graczy. Wszyscy widzą ozdoby, które wieszasz, razem z twoją nazwą.",
+   "state": "translated"
   }
  }
 }

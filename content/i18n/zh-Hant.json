@@ -1196,6 +1196,140 @@
     "aka": "這是「關燈遊戲」（lights out）謎題的變化版，名稱來自 1990 年代的一款掌上型遊戲。Zirve 的目標正好相反：點亮每一格。"
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "新年樹",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "Zirve 的新年樹",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "一起裝飾新年樹 · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "在大家一起裝飾的樹上，每抵達營地就能獲得裝飾，掛在你喜歡的位置。結束：{treeEnd}（伊斯坦堡時間）。",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "一起裝飾新年樹",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "所有玩家一起裝飾的同一棵樹。你掛上的裝飾會連同你的名字讓大家看到。",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "在大家一起裝飾的樹上，每抵達營地就能獲得裝飾，掛在你喜歡的位置。",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "結束：{treeEnd}（伊斯坦堡時間）。",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "這棵樹是什麼？",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "結束：{treeEnd}（伊斯坦堡時間）。之後樹會保持現狀，無法再掛上或購買裝飾。買了但沒掛上的裝飾，寶石會在結束後自動退還。",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "掛上或購買裝飾需要網路。",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "怎麼獲得裝飾？",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "爬塔吧：每 {campFloors} 層有一個營地。活動開始時你到過的最高營地之上的前 {treeCampOrnaments} 個營地，每個都給 1 個營地裝飾，等級依序提高：",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "青銅營地裝飾",
+    "白銀營地裝飾",
+    "黃金營地裝飾",
+    "白金營地裝飾",
+    "鑽石營地裝飾"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "每位玩家最多 {treeCampOrnaments} 個營地裝飾和 {treePurchaseLimit} 個購買的裝飾，共 {treeTotalLimit} 個。樹頂星星不計入。",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "特別裝飾",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "樹的商店有特別裝飾，還有獨一無二的樹頂星星。",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "裝飾用寶石購買，只能在本次活動中使用。掛上的裝飾無法取回，並會連同你的名字讓大家看到。活動結束前沒掛上的裝飾，寶石會在結束後自動退還。樹頂裝飾不計入上限。",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "怎麼掛上裝飾？",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "從背包選一個裝飾，點「掛上裝飾」。",
+    "點樹上的空位，那裡會出現裝飾的淡色預覽。點別的地方即可移動。",
+    "點「掛在這裡」確認。掛上的裝飾無法取回。"
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "掛上第一個營地裝飾，可獲得一次 {treeGems} 顆寶石。",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "瀏覽這棵樹",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "拖曳可旋轉樹，雙指縮放可放大縮小。側邊的按鈕也有相同功能。",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "點一個裝飾，可看到名稱、誰掛的以及何時掛的。若名稱不當，可在那裡檢舉或封鎖該玩家。",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "要接收新年樹提醒嗎？",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "想要的話，可在「設定」開啟新年樹提醒。當你獲得新的營地裝飾，以及活動結束前還有未掛上的裝飾時，我們會通知你。活動期間最多 4 則，21:00–09:00 不會發送。隨時可在設定 → 通知中關閉。",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "抵達第一個營地，掛上裝飾，贏得 {treeGems} 顆寶石。",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "新年樹 – 活動插圖",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve 是一款免費的 iPhone 與 iPad 邏輯解謎遊戲，由土耳其的獨立開發者 mm-apps 製作。所有玩家一起裝飾的同一棵樹。你掛上的裝飾會連同你的名字讓大家看到。",
+   "state": "translated"
   }
  }
 }

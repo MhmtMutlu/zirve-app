@@ -1196,6 +1196,140 @@
     "aka": "Het is een versie van de puzzel die bekendstaat als lights out, genoemd naar een elektronisch handheldspel uit de jaren 90. In Zirve is het doel omgekeerd: laat elk vakje branden."
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "Nieuwjaarsboom",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "De nieuwjaarsboom in Zirve",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "Versier de nieuwjaarsboom · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "In één boom die iedereen samen versiert, verdien je versiering bij de kampen en hang je die op waar je wilt. Einde: {treeEnd} (tijd in Istanboel).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "Versier de nieuwjaarsboom",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "Eén boom die alle spelers samen versieren. Iedereen ziet de versieringen die jij ophangt, met je naam erbij.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "In één boom die iedereen samen versiert, verdien je versiering bij de kampen en hang je die op waar je wilt.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "Einde: {treeEnd} (tijd in Istanboel).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "Wat is de boom?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "Einde: {treeEnd} (tijd in Istanboel). Daarna blijft de boom zoals hij is; er kunnen geen versieringen meer bij of gekocht worden. Voor gekochte versieringen die je niet hebt opgehangen, krijg je de edelstenen na het einde automatisch terug.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "Ophangen en kopen kan alleen met internet.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "Hoe krijg ik versieringen?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "Beklim de toren: elke {campFloors} verdiepingen is er een kamp. Elk van de eerste {treeCampOrnaments} kampen boven het hoogste kamp dat je bij de start van het evenement had bereikt, geeft 1 kampversiering, telkens een niveau hoger:",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "Bronzen kampversiering",
+    "Zilveren kampversiering",
+    "Gouden kampversiering",
+    "Platina kampversiering",
+    "Diamanten kampversiering"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "Per speler maximaal {treeCampOrnaments} kampversieringen en {treePurchaseLimit} gekochte, in totaal {treeTotalLimit}. De piekster telt niet mee.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "Speciale versieringen",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "In de boomwinkel vind je speciale versiering en één enkele piekster.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "Versieringen kosten edelstenen en gelden alleen voor dit evenement. Een opgehangen versiering kan niet terug en toont je naam aan iedereen. Voor een versiering die je bij het einde niet hebt opgehangen, krijg je de edelstenen daarna automatisch terug. De piek telt niet mee voor de limiet.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "Hoe hang ik een versiering op?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "Kies een versiering uit je inventaris en tik op 'Versiering ophangen'.",
+    "Tik op een vrije plek in de boom; daar verschijnt een vage voorvertoning van je versiering. Tik ergens anders om hem te verplaatsen.",
+    "Bevestig met 'Hier ophangen'. Een opgehangen versiering kan niet terug."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "Hang je eerste kampversiering op en krijg eenmalig {treeGems} edelstenen.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "De boom bekijken",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "Sleep om de boom te draaien en knijp om te zoomen. De knoppen aan de zijkant doen hetzelfde.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "Tik op een versiering om de naam te zien en wie hem wanneer heeft opgehangen. Is een naam ongepast, dan kun je hem daar melden of de speler blokkeren.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "Herinneringen voor de nieuwjaarsboom?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "Zet boomherinneringen aan in Instellingen als je wilt. We laten het weten als je een nieuwe kampversiering verdient en, voor het einde van het evenement, als je nog versieringen hebt om op te hangen. Hoogstens 4 meldingen tijdens het evenement, nooit tussen 21:00 en 09:00. Altijd uit te zetten in Instellingen → Meldingen.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "Bereik je eerste kamp, hang je versiering op en verdien {treeGems} edelstenen.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "Nieuwjaarsboom – illustratie van het event",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve is een gratis logische puzzelgame voor iPhone en iPad van mm-apps, een onafhankelijke ontwikkelaar in Turkije. Eén boom die alle spelers samen versieren. Iedereen ziet de versieringen die jij ophangt, met je naam erbij.",
+   "state": "translated"
   }
  }
 }

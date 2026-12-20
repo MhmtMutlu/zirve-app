@@ -1329,6 +1329,140 @@
   "press.contact_p": {
    "value": "For questions or more material, write to",
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "New Year tree",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "The New Year tree in Zirve",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "Deck the New Year Tree · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "On one tree decorated by everyone, earn ornaments as you reach camps and hang them wherever you like. Ends: {treeEnd} (Istanbul time).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "Deck the New Year Tree",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "One tree shared by every player. Everyone sees the ornaments you hang, with your name.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "On one tree decorated by everyone, earn ornaments as you reach camps and hang them wherever you like.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "Ends: {treeEnd} (Istanbul time).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "What is the tree?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "Ends: {treeEnd} (Istanbul time). After that the tree stays as it is; no more ornaments can be hung or bought. Gems for ornaments you bought but didn't hang are refunded automatically after the end.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "Hanging and buying ornaments needs internet.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "It is a decorated pine, much like a Christmas tree.",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "How do I get ornaments?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "Climb the tower: there's a camp every {campFloors} floors. Each of the first {treeCampOrnaments} camps above the highest camp you'd reached when the event began gives 1 camp ornament, one tier higher each time:",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "Bronze camp ornament",
+    "Silver camp ornament",
+    "Gold camp ornament",
+    "Platinum camp ornament",
+    "Diamond camp ornament"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "Each player can have up to {treeCampOrnaments} camp ornaments and {treePurchaseLimit} bought ones, {treeTotalLimit} in total. The top star doesn't count.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "Special ornaments",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "The tree shop has special ornaments and a single top star.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "Ornaments cost gems and are only for this event. A hung ornament can't be taken back and shows your name to everyone. Gems for an ornament you haven't hung by the end are refunded automatically afterwards. The tree topper doesn't count toward the limit.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "There is no new In-App Purchase for the event.",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "How do I hang one?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "Pick an ornament in your inventory and press Hang the ornament.",
+    "Tap a free spot on the tree; a faint preview of your ornament appears there. Tap elsewhere to move it.",
+    "Confirm with Hang it here. A hung ornament can't be taken back."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "Hang your first camp ornament to earn {treeGems} gems, once.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "Looking around",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "Drag to turn the tree and pinch to zoom. The buttons on the side do the same.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "Tap an ornament to see its name, who hung it and when. If a name is inappropriate, you can report it or block the player there.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "Want New Year tree reminders?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "Turn on tree reminders in Settings if you like. We'll let you know when you earn a new camp ornament and, before the event ends, if you still have ornaments to hang. At most 4 notifications during the event, never between 21:00 and 09:00. You can turn them off any time in Settings → Notifications.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "Reach your first camp, hang your ornament and earn {treeGems} gems.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "New Year tree – event illustration",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "The New Year tree in Zirve, a free logic puzzle game for iPhone and iPad, is one tree shared by every player. Everyone sees the ornaments you hang, with your name.",
+   "state": "translated"
   }
  }
 }

@@ -1196,6 +1196,140 @@
     "aka": "Ini versi teka-teki yang dikenal sebagai lights out, dinamai dari sebuah game genggam tahun 1990-an. Di Zirve tujuannya dibalik: nyalakan semua kotak."
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "Pohon Tahun Baru",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "Pohon Tahun Baru di Zirve",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "Hias Pohon Tahun Baru Bersama · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "Di satu pohon yang dihias bersama, dapatkan hiasan saat mencapai kamp dan gantung di mana saja kamu mau. Berakhir: {treeEnd} (waktu Istanbul).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "Hias Pohon Tahun Baru Bersama",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "Satu pohon bersama untuk semua pemain. Semua orang melihat hiasan yang kamu gantung, beserta namamu.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "Di satu pohon yang dihias bersama, dapatkan hiasan saat mencapai kamp dan gantung di mana saja kamu mau.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "Berakhir: {treeEnd} (waktu Istanbul).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "Apa itu pohonnya?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "Berakhir: {treeEnd} (waktu Istanbul). Setelah itu pohon tetap seperti ini; hiasan tidak bisa lagi digantung atau dibeli. Permata untuk hiasan yang kamu beli tapi tidak kamu gantung dikembalikan otomatis setelah acara berakhir.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "Menggantung dan membeli hiasan perlu internet.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "Bagaimana cara dapat hiasan?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "Daki menara: ada kamp setiap {campFloors} lantai. Setiap {treeCampOrnaments} kamp pertama di atas kamp tertinggi yang kamu capai saat acara dimulai memberi 1 hiasan kamp, tingkatnya naik setiap kali:",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "Hiasan kamp perunggu",
+    "Hiasan kamp perak",
+    "Hiasan kamp emas",
+    "Hiasan kamp platinum",
+    "Hiasan kamp berlian"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "Setiap pemain maksimal {treeCampOrnaments} hiasan kamp dan {treePurchaseLimit} hiasan beli, total {treeTotalLimit}. Bintang puncak tidak dihitung.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "Hiasan spesial",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "Toko pohon punya hiasan spesial dan satu-satunya bintang puncak.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "Hiasan dibeli dengan permata dan hanya berlaku di acara ini. Hiasan yang sudah digantung tidak bisa diambil kembali dan menampilkan namamu ke semua orang. Permata untuk hiasan yang belum kamu gantung sampai akhir acara dikembalikan otomatis setelahnya. Hiasan puncak tidak dihitung dalam batas.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "Bagaimana cara menggantung hiasan?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "Pilih hiasan dari inventarismu, lalu ketuk \"Gantung hiasan\".",
+    "Ketuk tempat kosong di pohon; pratinjau samar hiasanmu muncul di sana. Ketuk tempat lain untuk memindahkannya.",
+    "Konfirmasi dengan \"Gantung di sini\". Hiasan yang sudah digantung tidak bisa diambil kembali."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "Gantung hiasan kamp pertamamu untuk dapat {treeGems} permata, sekali saja.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "Menjelajahi pohon",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "Seret untuk memutar pohon dan cubit untuk zoom. Tombol di samping juga bisa.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "Ketuk hiasan untuk melihat namanya, siapa yang menggantungnya, dan kapan. Jika ada nama yang tidak pantas, kamu bisa melaporkannya atau memblokir pemainnya dari sana.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "Mau pengingat Pohon Tahun Baru?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "Nyalakan pengingat pohon di Pengaturan jika mau. Kami kabari saat kamu mendapat hiasan kamp baru dan, sebelum acara berakhir, jika masih ada hiasan yang belum digantung. Paling banyak 4 notifikasi selama acara, tidak pernah antara 21:00 dan 09:00. Bisa dimatikan kapan saja di Pengaturan → Notifikasi.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "Capai kamp pertamamu, gantung hiasanmu, dan dapatkan {treeGems} permata.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "Pohon Tahun Baru – ilustrasi event",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve adalah game teka-teki logika gratis untuk iPhone dan iPad buatan mm-apps, pengembang independen di Türkiye. Satu pohon bersama untuk semua pemain. Semua orang melihat hiasan yang kamu gantung, beserta namamu.",
+   "state": "translated"
   }
  }
 }

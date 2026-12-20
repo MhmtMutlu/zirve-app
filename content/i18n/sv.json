@@ -1196,6 +1196,140 @@
     "aka": "Det är en variant av pusslet lights out, uppkallat efter ett elektroniskt handspel från 1990-talet. I Zirve är målet det omvända: tänd varje ruta."
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "Nyårsgran",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "Nyårsgranen i Zirve",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "Pynta nyårsgranen tillsammans · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "I en gran som alla pyntar tillsammans får du pynt vid lägren och hänger upp det där du vill. Slut: {treeEnd} (Istanbul-tid).",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "Pynta nyårsgranen tillsammans",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "En gemensam gran för alla spelare. Alla ser pyntet du hänger upp, med ditt namn.",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "I en gran som alla pyntar tillsammans får du pynt vid lägren och hänger upp det där du vill.",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "Slut: {treeEnd} (Istanbul-tid).",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "Vad är granen?",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "Slut: {treeEnd} (Istanbul-tid). Sedan står granen kvar som den är; inget mer pynt kan hängas upp eller köpas. Ädelstenarna för köpt pynt som du inte hängt upp får du tillbaka automatiskt efter slutet.",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "Att hänga upp och köpa pynt kräver internet.",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "Hur får jag pynt?",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "Klättra i tornet: det finns ett läger var {campFloors}:e våning. Vart och ett av de första {treeCampOrnaments} lägren ovanför det högsta läger du hade nått när evenemanget började ger 1 lägerpynt, en nivå högre varje gång:",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "Lägerpynt i brons",
+    "Lägerpynt i silver",
+    "Lägerpynt i guld",
+    "Lägerpynt i platina",
+    "Lägerpynt i diamant"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "Per spelare högst {treeCampOrnaments} lägerpynt och {treePurchaseLimit} köpta, totalt {treeTotalLimit}. Toppstjärnan räknas inte.",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "Specialpynt",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "I granbutiken finns specialpynt och en enda toppstjärna.",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "Pynt kostar ädelstenar och gäller bara under det här evenemanget. Upphängt pynt kan inte tas tillbaka och visar ditt namn för alla. Ädelstenarna för pynt du inte hängt upp till slutet får du tillbaka automatiskt efteråt. Toppstjärnan räknas inte in i gränsen.",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "Hur hänger jag upp pynt?",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "Välj ett pynt i ditt förråd och tryck på ”Häng upp pyntet”.",
+    "Tryck på en ledig plats i granen; där syns en blek förhandsvisning av pyntet. Tryck någon annanstans för att flytta det.",
+    "Bekräfta med ”Häng här”. Upphängt pynt kan inte tas tillbaka."
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "Häng upp ditt första lägerpynt och få {treeGems} ädelstenar, en gång.",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "Titta runt i granen",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "Dra för att vrida granen och nyp för att zooma. Knapparna på sidan gör samma sak.",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "Tryck på ett pynt för att se namnet och vem som hängde upp det och när. Är ett namn olämpligt kan du anmäla det eller blockera spelaren där.",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "Vill du ha påminnelser om nyårsgranen?",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "Slå på granpåminnelser i Inställningar om du vill. Vi säger till när du får ett nytt lägerpynt och, innan evenemanget slutar, om du har pynt kvar att hänga upp. Högst 4 notiser under evenemanget, aldrig mellan 21:00 och 09:00. Stäng av när du vill i Inställningar → Notiser.",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "Nå ditt första läger, häng upp ditt pynt och få {treeGems} ädelstenar.",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "Nyårsgran – illustration av eventet",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirve är ett gratis logikpusselspel för iPhone och iPad från mm-apps, en oberoende utvecklare i Turkiet. En gemensam gran för alla spelare. Alla ser pyntet du hänger upp, med ditt namn.",
+   "state": "translated"
   }
  }
 }

@@ -1196,6 +1196,140 @@
     "aka": "1990年代の携帯型電子ゲームから名前をとった、ライツアウトと呼ばれるパズルの一種です。Zirveでは目標が逆で、すべてのマスを明るくします。"
    },
    "state": "translated"
+  },
+  "tree.title": {
+   "value": "お正月ツリー",
+   "state": "translated"
+  },
+  "tree.h1": {
+   "value": "Zirveのお正月ツリー",
+   "state": "translated"
+  },
+  "tree.page_title": {
+   "value": "みんなでお正月ツリーを飾ろう · Zirve",
+   "state": "translated"
+  },
+  "tree.desc": {
+   "value": "みんなで飾る1本のツリーに、キャンプに着くたびにもらえる飾りを好きな場所に付けよう。終了：{treeEnd}（イスタンブール時間）。",
+   "state": "translated"
+  },
+  "tree.event_name": {
+   "value": "みんなでお正月ツリーを飾ろう",
+   "state": "translated"
+  },
+  "tree.lead": {
+   "value": "全プレイヤーで飾る、みんなのツリーです。あなたが付けた飾りは、あなたの名前と一緒にみんなに見えます。",
+   "state": "translated"
+  },
+  "tree.summary": {
+   "value": "みんなで飾る1本のツリーに、キャンプに着くたびにもらえる飾りを好きな場所に付けよう。",
+   "state": "translated"
+  },
+  "tree.until": {
+   "value": "終了：{treeEnd}（イスタンブール時間）。",
+   "state": "translated"
+  },
+  "tree.what_h2": {
+   "value": "ツリーって何？",
+   "state": "translated"
+  },
+  "tree.ends": {
+   "value": "終了：{treeEnd}（イスタンブール時間）。その後ツリーはそのまま残り、飾りの追加や購入はできません。購入したのに付けなかった飾りのジェムは、終了後に自動で返還されます。",
+   "state": "translated"
+  },
+  "tree.net": {
+   "value": "飾りを付けたり買ったりするにはインターネットが必要です。",
+   "state": "translated"
+  },
+  "tree.aka": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.earn_h2": {
+   "value": "飾りの手に入れ方",
+   "state": "translated"
+  },
+  "tree.earn_camp": {
+   "value": "タワーを登ろう：{campFloors}階ごとにキャンプがあります。イベント開始時に到達していた一番高いキャンプより上の、最初の{treeCampOrnaments}個のキャンプでそれぞれキャンプの飾りが1つもらえ、ランクが順に上がります：",
+   "state": "translated"
+  },
+  "tree.camp_names": {
+   "value": [
+    "ブロンズのキャンプ飾り",
+    "シルバーのキャンプ飾り",
+    "ゴールドのキャンプ飾り",
+    "プラチナのキャンプ飾り",
+    "ダイヤモンドのキャンプ飾り"
+   ],
+   "state": "translated"
+  },
+  "tree.limits": {
+   "value": "1人あたりキャンプの飾り最大{treeCampOrnaments}個、購入した飾り最大{treePurchaseLimit}個、合計{treeTotalLimit}個まで。てっぺんの星は数えません。",
+   "state": "translated"
+  },
+  "tree.shop_h2": {
+   "value": "特別な飾り",
+   "state": "translated"
+  },
+  "tree.shop_p": {
+   "value": "ツリーのショップには特別な飾りと、ひとつだけのてっぺんの星も。",
+   "state": "translated"
+  },
+  "tree.shop_note": {
+   "value": "飾りはジェムで購入し、このイベントでのみ使えます。付けた飾りは取り外せず、あなたの名前と一緒にみんなに表示されます。終了までに付けなかった飾りのジェムは、終了後に自動で返還されます。てっぺんの飾りは上限に含まれません。",
+   "state": "translated"
+  },
+  "tree.no_iap": {
+   "value": "",
+   "state": "translated"
+  },
+  "tree.hang_h2": {
+   "value": "飾りの付け方",
+   "state": "translated"
+  },
+  "tree.hang_steps": {
+   "value": [
+    "持ち物から飾りを選び、「飾りを付ける」をタップします。",
+    "ツリーの空いている場所をタップすると、そこに飾りの薄いプレビューが出ます。別の場所をタップすると移動できます。",
+    "「ここに付ける」で確定します。付けた飾りは取り外せません。"
+   ],
+   "state": "translated"
+  },
+  "tree.hang_reward": {
+   "value": "最初のキャンプの飾りを付けると、1回だけ{treeGems}ジェムもらえます。",
+   "state": "translated"
+  },
+  "tree.look_h2": {
+   "value": "ツリーを見て回る",
+   "state": "translated"
+  },
+  "tree.look_turn": {
+   "value": "ドラッグでツリーを回し、ピンチで拡大・縮小します。横のボタンでも同じことができます。",
+   "state": "translated"
+  },
+  "tree.look_tap": {
+   "value": "飾りをタップすると、名前と、誰がいつ付けたかが見られます。不適切な名前があれば、そこから通報やプレイヤーのブロックができます。",
+   "state": "translated"
+  },
+  "tree.remind_h2": {
+   "value": "お正月ツリーのリマインダーを受け取りますか？",
+   "state": "translated"
+  },
+  "tree.remind_p": {
+   "value": "ツリーのリマインダーは設定でオンにできます。新しいキャンプの飾りを手に入れたときと、イベント終了前に付けていない飾りが残っているときにお知らせします。イベント中は最大4回、21:00〜9:00は送りません。設定 → 通知でいつでもオフにできます。",
+   "state": "translated"
+  },
+  "tree.home_p": {
+   "value": "最初のキャンプに着いて飾りを付けると、{treeGems}ジェムもらえます。",
+   "state": "translated"
+  },
+  "tree.img_alt": {
+   "value": "お正月ツリー – イベントのイラスト",
+   "state": "translated"
+  },
+  "tree.intro": {
+   "value": "Zirveは、トルコの個人開発者mm-appsが作った、iPhoneとiPad向けの無料ロジックパズルゲームです。全プレイヤーで飾る、みんなのツリーです。あなたが付けた飾りは、あなたの名前と一緒にみんなに見えます。",
+   "state": "translated"
   }
  }
 }
